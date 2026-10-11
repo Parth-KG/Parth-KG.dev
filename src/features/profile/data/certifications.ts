@@ -14,13 +14,12 @@ export const CERTIFICATIONS: Certification[] = [
     credentialURL: "https://coursera.org/verify/TI08CU6WEASZ",
   },
   {
-    // Certificate not yet supplied; add issueDate and the coursera.org/verify link when it is.
     title: "Supervised Machine Learning: Regression and Classification",
     issuer: "DeepLearning.AI and Stanford Online, via Coursera",
     issuerIconName: "coursera",
-    issueDate: "",
-    credentialID: "",
-    credentialURL: "",
+    issueDate: "2026-01-26",
+    credentialID: "EKE6L66A44QM",
+    credentialURL: "https://coursera.org/verify/EKE6L66A44QM",
   },
   {
     title: "CS50x: ten problem sets and a final project",
