@@ -16,7 +16,7 @@ export function Certifications() {
 
       <CollapsibleList
         items={CERTIFICATIONS}
-        max={3}
+        max={8}
         renderItem={(item) => <CertificationItem certification={item} />}
       />
 
