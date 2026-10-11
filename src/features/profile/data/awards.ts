@@ -9,7 +9,6 @@ export const AWARDS: Award[] = [
     grade: "Open Innovation Track · Nerds Room at the Paytm office, Noida, 27 June 2026",
     description: "With Sarkari-Sahayak, built end to end in a team of four.",
     referenceLink: "/certificates/agentathon-2026-participation.jpg",
-    referenceLabel: "View participation certificate",
   },
   {
     id: "hackblr-2026",
