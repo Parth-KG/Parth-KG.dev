@@ -10,8 +10,8 @@ const Toaster = dynamic(
 );
 
 /**
- * Each page keeps its own theme choice: the research defaults to the OS
- * setting, the production to dark. Separate storage keys keep them apart.
+ * Each page keeps its own theme choice: home and research default to the OS
+ * setting, engineering to dark. Separate storage keys keep them apart.
  */
 export function Providers({
   children,

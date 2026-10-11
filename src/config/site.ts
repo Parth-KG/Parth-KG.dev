@@ -17,7 +17,7 @@ export const META_THEME_COLORS = {
 /** The two pages. Each is sent to a different audience, so each stands alone. */
 export const PAGES: NavItem[] = [
   { title: "Research", href: "/research" },
-  { title: "Production", href: "/production" },
+  { title: "Engineering", href: "/engineering" },
 ];
 
 export const RESEARCH_NAV: NavItem[] = [
@@ -28,7 +28,7 @@ export const RESEARCH_NAV: NavItem[] = [
   { title: "Blog", href: "#blog" },
 ];
 
-export const PRODUCTION_NAV: NavItem[] = [
+export const ENGINEERING_NAV: NavItem[] = [
   { title: "Products", href: "#products" },
   { title: "Architecture", href: "#architecture" },
   { title: "Screens", href: "#screens" },

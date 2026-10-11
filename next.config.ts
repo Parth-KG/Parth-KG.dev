@@ -5,10 +5,9 @@ const nextConfig: NextConfig = {
   images: { unoptimized: true },
   async redirects() {
     return [
-      // The root sends visitors to the research page; the two shareable URLs are explicit.
-      { source: "/", destination: "/research", permanent: true },
-      // The old production URL.
-      { source: "/workshop", destination: "/production", permanent: true },
+      // Earlier names for the engineering page.
+      { source: "/workshop", destination: "/engineering", permanent: true },
+      { source: "/production", destination: "/engineering", permanent: true },
     ];
   },
 };

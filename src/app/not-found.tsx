@@ -14,7 +14,7 @@ export default function NotFound() {
             Nothing here. The number may have been real once.
           </p>
           <p className="mt-6 font-mono text-sm">
-            <Link className="link" href="/research">Research</Link> · <Link className="link" href="/production">Production</Link>
+            <Link className="link" href="/research">Research</Link> · <Link className="link" href="/engineering">Engineering</Link>
           </p>
         </div>
       </main>

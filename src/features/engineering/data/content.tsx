@@ -9,7 +9,7 @@ import type { TermLine } from "../components/terminal";
  * this transcript was written, not captured. Replace with real output
  * before launch.
  */
-export const TERMINAL_TITLE = "parth@production · illustrative session";
+export const TERMINAL_TITLE = "parth@ships · illustrative session";
 export const TERMINAL_SCRIPT: TermLine[] = [
   { kind: "cmd", text: "cd neuroscan-ood && pytest -q" },
   { kind: "ok", text: "24 passed" },

@@ -10,7 +10,10 @@ const LINKS = [
   { title: "ORCID", href: "https://orcid.org/0009-0004-8674-6002" },
 ];
 
-export function SiteFooter({ other }: { other: { title: string; href: string; note: string } }) {
+type Other = { title: string; href: string; note: string };
+
+export function SiteFooter({ other, others }: { other?: Other; others?: Other[] }) {
+  const links = others ?? (other ? [other] : []);
   return (
     <footer className="max-w-screen overflow-x-hidden px-2">
       <div className="screen-line-before mx-auto border-x border-edge pt-4 md:max-w-3xl">
@@ -21,12 +24,16 @@ export function SiteFooter({ other }: { other: { title: string; href: string; no
           </a>{" "}
           layout by Nguyen Chanh Dai, MIT licence.
         </p>
-        <p className="mb-4 px-4 font-mono text-sm text-muted-foreground">
-          <Link className="link text-foreground" href={other.href}>
-            {other.title}
-          </Link>
-          : {other.note}
-        </p>
+        <div className="mb-4 space-y-1 px-4 font-mono text-sm text-muted-foreground">
+          {links.map((l) => (
+            <p key={l.href}>
+              <Link className="link text-foreground" href={l.href}>
+                {l.title}
+              </Link>
+              : {l.note}
+            </p>
+          ))}
+        </div>
 
         <div
           className={cn(

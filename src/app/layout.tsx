@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   creator: USER.displayName,
   openGraph: {
     siteName: SITE_INFO.name,
-    url: "/research",
+    url: "/",
     type: "profile",
     firstName: USER.firstName,
     lastName: USER.lastName,

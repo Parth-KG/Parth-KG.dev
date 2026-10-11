@@ -8,7 +8,7 @@ import { EmailItem } from "./email-item";
 import { IntroItem } from "./intro-item";
 import { JobItem } from "./job-item";
 
-export function Overview({ variant = "research" }: { variant?: "research" | "production" }) {
+export function Overview({ variant = "research" }: { variant?: "research" | "engineering" }) {
   return (
     <Panel>
       <h2 className="sr-only">Overview</h2>

@@ -7,7 +7,7 @@ import { SeparatorBand } from "@/components/separator-band";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { Tag } from "@/components/ui/tag";
-import { PRODUCTION_NAV } from "@/config/site";
+import { ENGINEERING_NAV } from "@/config/site";
 import { Overview } from "@/features/profile/components/overview";
 import { Panel, PanelContent, PanelHeader, PanelTitle } from "@/features/profile/components/panel";
 import { ProfileCover } from "@/features/profile/components/profile-cover";
@@ -15,14 +15,14 @@ import { ProfileHeader } from "@/features/profile/components/profile-header";
 import { Results } from "@/features/profile/components/results";
 import { TiltCard } from "@/features/profile/components/results/tilt-card";
 import { TeckStack } from "@/features/profile/components/teck-stack";
-import { PRODUCTION_STACK } from "@/features/profile/data/tech-stack";
-import { USER, PRODUCTION_INTRO } from "@/features/profile/data/user";
-import { CountUp } from "@/features/production/components/count-up";
-import { EmailCta } from "@/features/production/components/email-cta";
-import { LampGrid } from "@/features/production/components/lamp-grid";
-import { StripReel } from "@/features/production/components/strip-reel";
-import { Terminal } from "@/features/production/components/terminal";
-import { TotaDiagram } from "@/features/production/components/tota-diagram";
+import { ENGINEERING_STACK } from "@/features/profile/data/tech-stack";
+import { USER, ENGINEERING_INTRO } from "@/features/profile/data/user";
+import { CountUp } from "@/features/engineering/components/count-up";
+import { EmailCta } from "@/features/engineering/components/email-cta";
+import { LampGrid } from "@/features/engineering/components/lamp-grid";
+import { StripReel } from "@/features/engineering/components/strip-reel";
+import { Terminal } from "@/features/engineering/components/terminal";
+import { TotaDiagram } from "@/features/engineering/components/tota-diagram";
 import {
   CURRENTLY,
   PRODUCTS,
@@ -31,36 +31,36 @@ import {
   STATS,
   TERMINAL_SCRIPT,
   TERMINAL_TITLE,
-} from "@/features/production/data/content";
+} from "@/features/engineering/data/content";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: { absolute: "Parth Krishan Goswami · Production" },
+  title: { absolute: "Parth Krishan Goswami · Engineering" },
   description:
     "What Parth Krishan Goswami ships: Sarkari-Sahayak, Tota, MeraPaisa and a neural network written by hand. Python, Kotlin and ML systems.",
-  alternates: { canonical: "/production" },
+  alternates: { canonical: "/engineering" },
   openGraph: {
-    url: "/production",
-    images: [{ url: "/og-production.png", width: 1200, height: 630, alt: "Parth Krishan Goswami · Production" }],
+    url: "/engineering",
+    images: [{ url: "/og-engineering.png", width: 1200, height: 630, alt: "Parth Krishan Goswami · Engineering" }],
   },
 };
 
 const DOTS =
   "[--pattern-foreground:var(--color-zinc-950)]/5 dark:[--pattern-foreground:var(--color-white)]/5 bg-[radial-gradient(var(--pattern-foreground)_1px,transparent_0)] bg-size-[10px_10px] bg-center bg-zinc-950/0.75 dark:bg-white/0.75";
 
-export default function ProductionPage() {
+export default function EngineeringPage() {
   return (
     <>
       <PersonJsonLd />
-      <SiteHeader current="/production" sections={PRODUCTION_NAV} />
+      <SiteHeader current="/engineering" sections={ENGINEERING_NAV} />
 
       <main className="max-w-screen overflow-x-clip px-2">
         <div className="mx-auto md:max-w-3xl">
           <ProfileCover />
-          <ProfileHeader flipSentences={PRODUCTION_INTRO.flipSentences} hatchNote={PRODUCTION_INTRO.hatchNote} />
+          <ProfileHeader flipSentences={ENGINEERING_INTRO.flipSentences} hatchNote={ENGINEERING_INTRO.hatchNote} />
           <SeparatorBand />
 
-          <Overview variant="production" />
+          <Overview variant="engineering" />
           <SeparatorBand />
 
           {/* Terminal hero */}
@@ -68,7 +68,7 @@ export default function ProductionPage() {
             <div className="hidden w-40 shrink-0 flex-col border-r border-edge sm:flex">
               <div className="grow bg-[repeating-linear-gradient(315deg,var(--pattern-foreground)_0,var(--pattern-foreground)_1px,transparent_0,transparent_50%)] bg-size-[10px_10px] [--pattern-foreground:var(--color-edge)]/56" />
               <p className="border-t border-edge px-4 py-3 font-mono text-xs leading-5 text-muted-foreground">
-                02 · Production
+                02 · Engineering
                 <br />
                 what I ship
               </p>
@@ -163,7 +163,7 @@ export default function ProductionPage() {
           <Results />
           <SeparatorBand />
 
-          <TeckStack items={PRODUCTION_STACK} />
+          <TeckStack items={ENGINEERING_STACK} />
           <SeparatorBand />
 
           {/* Currently */}
@@ -221,7 +221,7 @@ export default function ProductionPage() {
         </div>
       </main>
 
-      <SiteFooter other={{ title: "Research", href: "/research", note: "research, results and writing" }} />
+      <SiteFooter other={{ title: "Research", href: "/research", note: "studies, results and writing" }} />
       <ScrollTop />
     </>
   );

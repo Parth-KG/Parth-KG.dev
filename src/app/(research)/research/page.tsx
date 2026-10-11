@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/research" },
   openGraph: {
     url: "/research",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Parth Krishan Goswami · Research" }],
+    images: [{ url: "/og-research.png", width: 1200, height: 630, alt: "Parth Krishan Goswami · Research" }],
   },
 };
 
@@ -83,7 +83,7 @@ export default function ResearchPage() {
         </div>
       </main>
 
-      <SiteFooter other={{ title: "Production", href: "/production", note: "products, screens and architecture" }} />
+      <SiteFooter other={{ title: "Engineering", href: "/engineering", note: "products, screens and architecture" }} />
       <ScrollTop />
     </>
   );

@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-/** /Research and /Production typed by hand land on the lowercase routes. */
+/** /Research and /Engineering typed by hand land on the lowercase routes. */
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const lower = pathname.toLowerCase();

@@ -1,9 +1,12 @@
 # parthkg
 
-Personal site of Parth Krishan Goswami. Two pages, one skeleton:
+Personal site of Parth Krishan Goswami. A home page and two doors, one skeleton:
 
-- `/research` Research: research, results, writing. Light by default. `/` redirects here.
-- `/production` Production: products, architecture, screens. Dark by default.
+- `/` Home: photo, intro, and the two ways in. Follows the system theme.
+- `/research` Research: studies, results, writing. Light by default.
+- `/engineering` Engineering: products, architecture, screens. Dark by default.
+
+`/workshop` and `/production` are old names and redirect to `/engineering`.
 
 Built on the MIT-licensed layout from [chanhdai.com](https://chanhdai.com) (Nguyen Chanh Dai), see `LICENSE`. Next.js 15, React 19, Tailwind CSS 4, Motion.
 
@@ -33,7 +36,7 @@ The Blog panel fetches the five latest posts from Hashnode at build time and eve
 ## Before going live
 
 - [ ] Name recording: drop an `.mp3` at `public/audio/name.mp3` and set `namePronunciationUrl: "/audio/name.mp3"` in `src/features/profile/data/user.ts`. Until then the speaker icon uses the browser's speech synthesis.
-- [ ] Screens: add five screenshots under `public/screens/` and fill in `src` for each entry in `SCREENS` (`src/features/production/data/content.tsx`).
+- [ ] Screens: add five screenshots under `public/screens/` and fill in `src` for each entry in `SCREENS` (`src/features/engineering/data/content.tsx`).
 - [ ] Terminal: the session in `TERMINAL_SCRIPT` (same file) is labelled illustrative. Replace the lines with real output if you want the label gone, then change `TERMINAL_TITLE`.
 - [ ] `NEXT_PUBLIC_APP_URL` set on Vercel, and `SITE_INFO.url` in `src/config/site.ts` if the domain is not `parthkg.vercel.app`.
 - [ ] GitHub README fixes on your side (MNIST, lang-helper-bot, MeraPaisa test counts, profile README links and pins).
@@ -43,9 +46,10 @@ The Blog panel fetches the five latest posts from Hashnode at build time and eve
 | What | File |
 | --- | --- |
 | Name, tagline, flip sentences, email, intro rows | `src/features/profile/data/user.ts` |
+| Home page copy: intro paragraph, the two door cards | `src/features/home/data/content.ts` |
 | Every number on the site | `src/features/profile/data/numbers.ts` |
 | Research, experience, projects, awards, certifications, stack | `src/features/profile/data/*.ts` |
-| Production copy: terminal, products, screens, receipts, stats, currently | `src/features/production/data/content.tsx` |
+| Engineering copy: terminal, products, screens, receipts, stats, currently | `src/features/engineering/data/content.tsx` |
 | Nav, site URL, page list | `src/config/site.ts` |
 | Charts | `src/features/profile/components/results/charts.tsx` |
 | OG images, avatar, social icons | `public/` |
