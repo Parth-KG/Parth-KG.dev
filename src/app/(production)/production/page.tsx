@@ -7,7 +7,7 @@ import { SeparatorBand } from "@/components/separator-band";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { Tag } from "@/components/ui/tag";
-import { WORKSHOP_NAV } from "@/config/site";
+import { PRODUCTION_NAV } from "@/config/site";
 import { Overview } from "@/features/profile/components/overview";
 import { Panel, PanelContent, PanelHeader, PanelTitle } from "@/features/profile/components/panel";
 import { ProfileCover } from "@/features/profile/components/profile-cover";
@@ -15,14 +15,14 @@ import { ProfileHeader } from "@/features/profile/components/profile-header";
 import { Results } from "@/features/profile/components/results";
 import { TiltCard } from "@/features/profile/components/results/tilt-card";
 import { TeckStack } from "@/features/profile/components/teck-stack";
-import { WORKSHOP_STACK } from "@/features/profile/data/tech-stack";
-import { USER, WORKSHOP_INTRO } from "@/features/profile/data/user";
-import { CountUp } from "@/features/workshop/components/count-up";
-import { EmailCta } from "@/features/workshop/components/email-cta";
-import { LampGrid } from "@/features/workshop/components/lamp-grid";
-import { StripReel } from "@/features/workshop/components/strip-reel";
-import { Terminal } from "@/features/workshop/components/terminal";
-import { TotaDiagram } from "@/features/workshop/components/tota-diagram";
+import { PRODUCTION_STACK } from "@/features/profile/data/tech-stack";
+import { USER, PRODUCTION_INTRO } from "@/features/profile/data/user";
+import { CountUp } from "@/features/production/components/count-up";
+import { EmailCta } from "@/features/production/components/email-cta";
+import { LampGrid } from "@/features/production/components/lamp-grid";
+import { StripReel } from "@/features/production/components/strip-reel";
+import { Terminal } from "@/features/production/components/terminal";
+import { TotaDiagram } from "@/features/production/components/tota-diagram";
 import {
   CURRENTLY,
   PRODUCTS,
@@ -31,36 +31,36 @@ import {
   STATS,
   TERMINAL_SCRIPT,
   TERMINAL_TITLE,
-} from "@/features/workshop/data/content";
+} from "@/features/production/data/content";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Workshop",
+  title: { absolute: "Parth Krishan Goswami · Production" },
   description:
     "What Parth Krishan Goswami ships: Sarkari-Sahayak, Tota, MeraPaisa and a neural network written by hand. Python, Kotlin and ML systems.",
-  alternates: { canonical: "/workshop" },
+  alternates: { canonical: "/production" },
   openGraph: {
-    url: "/workshop",
-    images: [{ url: "/og-workshop.png", width: 1200, height: 630, alt: "Parth Krishan Goswami · Workshop" }],
+    url: "/production",
+    images: [{ url: "/og-production.png", width: 1200, height: 630, alt: "Parth Krishan Goswami · Production" }],
   },
 };
 
 const DOTS =
   "[--pattern-foreground:var(--color-zinc-950)]/5 dark:[--pattern-foreground:var(--color-white)]/5 bg-[radial-gradient(var(--pattern-foreground)_1px,transparent_0)] bg-size-[10px_10px] bg-center bg-zinc-950/0.75 dark:bg-white/0.75";
 
-export default function WorkshopPage() {
+export default function ProductionPage() {
   return (
     <>
       <PersonJsonLd />
-      <SiteHeader current="/workshop" sections={WORKSHOP_NAV} />
+      <SiteHeader current="/production" sections={PRODUCTION_NAV} />
 
       <main className="max-w-screen overflow-x-clip px-2">
         <div className="mx-auto md:max-w-3xl">
           <ProfileCover />
-          <ProfileHeader flipSentences={WORKSHOP_INTRO.flipSentences} hatchNote={WORKSHOP_INTRO.hatchNote} />
+          <ProfileHeader flipSentences={PRODUCTION_INTRO.flipSentences} hatchNote={PRODUCTION_INTRO.hatchNote} />
           <SeparatorBand />
 
-          <Overview variant="workshop" />
+          <Overview variant="production" />
           <SeparatorBand />
 
           {/* Terminal hero */}
@@ -68,7 +68,7 @@ export default function WorkshopPage() {
             <div className="hidden w-40 shrink-0 flex-col border-r border-edge sm:flex">
               <div className="grow bg-[repeating-linear-gradient(315deg,var(--pattern-foreground)_0,var(--pattern-foreground)_1px,transparent_0,transparent_50%)] bg-size-[10px_10px] [--pattern-foreground:var(--color-edge)]/56" />
               <p className="border-t border-edge px-4 py-3 font-mono text-xs leading-5 text-muted-foreground">
-                02 · Workshop
+                02 · Production
                 <br />
                 what I ship
               </p>
@@ -159,11 +159,11 @@ export default function WorkshopPage() {
           </section>
           <SeparatorBand />
 
-          {/* Results, shared with the notebook */}
+          {/* Results, shared with the research */}
           <Results />
           <SeparatorBand />
 
-          <TeckStack items={WORKSHOP_STACK} />
+          <TeckStack items={PRODUCTION_STACK} />
           <SeparatorBand />
 
           {/* Currently */}
@@ -221,7 +221,7 @@ export default function WorkshopPage() {
         </div>
       </main>
 
-      <SiteFooter other={{ title: "Notebook", href: "/", note: "research, results and writing" }} />
+      <SiteFooter other={{ title: "Research", href: "/research", note: "research, results and writing" }} />
       <ScrollTop />
     </>
   );

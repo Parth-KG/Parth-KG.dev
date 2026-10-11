@@ -58,8 +58,8 @@ The habit carries into what I ship. In an LLM assistant over 3,397 government we
 export const ORCID = "0009-0004-8674-6002";
 export const EDUCATION_LINE = "B.Tech IT, Minor in AI/ML, at MSIT, GGSIPU · Class of 2027";
 
-/** The workshop page's variant of the intro, aimed at recruiters. */
-export const WORKSHOP_INTRO = {
+/** The production page's variant of the intro, aimed at recruiters. */
+export const PRODUCTION_INTRO = {
   flipSentences: [
     "I ship the systems around the numbers.",
     "Sarkari-Sahayak: 3,397 welfare schemes by voice or chat, Top 4 at Agent{a}thon 2026.",
@@ -71,6 +71,6 @@ export const WORKSHOP_INTRO = {
     "Ships Python, Kotlin and ML systems · open to applied ML, research engineering and systems roles, Delhi NCR or remote",
 };
 
-export const NOTEBOOK_INTRO = {
+export const RESEARCH_INTRO = {
   hatchNote: "split: patient · seeds: 10 · p < 0.001",
 };

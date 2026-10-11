@@ -27,7 +27,7 @@ export const TECH_STACK: TechStack[] = [
   { key: "docker", title: "Docker", href: "https://www.docker.com", categories: ["Tooling"] },
 ];
 
-export const WORKSHOP_STACK: TechStack[] = [
+export const PRODUCTION_STACK: TechStack[] = [
   { key: "python", title: "Python", href: "https://www.python.org", categories: ["Language"] },
   { key: "kotlin", title: "Kotlin", href: "https://kotlinlang.org", categories: ["Language"] },
   { key: "sql", title: "SQL", href: "https://www.sqlite.org", categories: ["Language"] },

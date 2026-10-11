@@ -2,8 +2,8 @@
 
 Personal site of Parth Krishan Goswami. Two pages, one skeleton:
 
-- `/` Notebook: research, results, writing. Light by default.
-- `/workshop` Workshop: products, architecture, screens. Dark by default.
+- `/research` Research: research, results, writing. Light by default. `/` redirects here.
+- `/production` Production: products, architecture, screens. Dark by default.
 
 Built on the MIT-licensed layout from [chanhdai.com](https://chanhdai.com) (Nguyen Chanh Dai), see `LICENSE`. Next.js 15, React 19, Tailwind CSS 4, Motion.
 
@@ -33,7 +33,7 @@ The Blog panel fetches the five latest posts from Hashnode at build time and eve
 ## Before going live
 
 - [ ] Name recording: drop an `.mp3` at `public/audio/name.mp3` and set `namePronunciationUrl: "/audio/name.mp3"` in `src/features/profile/data/user.ts`. Until then the speaker icon uses the browser's speech synthesis.
-- [ ] Screens: add five screenshots under `public/screens/` and fill in `src` for each entry in `SCREENS` (`src/features/workshop/data/content.tsx`).
+- [ ] Screens: add five screenshots under `public/screens/` and fill in `src` for each entry in `SCREENS` (`src/features/production/data/content.tsx`).
 - [ ] Terminal: the session in `TERMINAL_SCRIPT` (same file) is labelled illustrative. Replace the lines with real output if you want the label gone, then change `TERMINAL_TITLE`.
 - [ ] `NEXT_PUBLIC_APP_URL` set on Vercel, and `SITE_INFO.url` in `src/config/site.ts` if the domain is not `parthkg.vercel.app`.
 - [ ] GitHub README fixes on your side (MNIST, lang-helper-bot, MeraPaisa test counts, profile README links and pins).
@@ -45,7 +45,7 @@ The Blog panel fetches the five latest posts from Hashnode at build time and eve
 | Name, tagline, flip sentences, email, intro rows | `src/features/profile/data/user.ts` |
 | Every number on the site | `src/features/profile/data/numbers.ts` |
 | Research, experience, projects, awards, certifications, stack | `src/features/profile/data/*.ts` |
-| Workshop copy: terminal, products, screens, receipts, stats, currently | `src/features/workshop/data/content.tsx` |
+| Production copy: terminal, products, screens, receipts, stats, currently | `src/features/production/data/content.tsx` |
 | Nav, site URL, page list | `src/config/site.ts` |
 | Charts | `src/features/profile/components/results/charts.tsx` |
 | OG images, avatar, social icons | `public/` |

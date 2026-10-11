@@ -8,13 +8,13 @@ import { EmailItem } from "./email-item";
 import { IntroItem } from "./intro-item";
 import { JobItem } from "./job-item";
 
-export function Overview({ variant = "notebook" }: { variant?: "notebook" | "workshop" }) {
+export function Overview({ variant = "research" }: { variant?: "research" | "production" }) {
   return (
     <Panel>
       <h2 className="sr-only">Overview</h2>
 
       <PanelContent className="space-y-2">
-        {variant === "notebook" ? (
+        {variant === "research" ? (
           <>
             {USER.jobs.map((job) => (
               <JobItem key={job.company} title={job.title} company={job.company} website={job.website} />

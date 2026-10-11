@@ -9,7 +9,7 @@ import type { TermLine } from "../components/terminal";
  * this transcript was written, not captured. Replace with real output
  * before launch.
  */
-export const TERMINAL_TITLE = "parth@workshop · illustrative session";
+export const TERMINAL_TITLE = "parth@production · illustrative session";
 export const TERMINAL_SCRIPT: TermLine[] = [
   { kind: "cmd", text: "cd neuroscan-ood && pytest -q" },
   { kind: "ok", text: "24 passed" },
@@ -80,7 +80,7 @@ export const RECEIPTS = [
   {
     kicker: "neuroscan-ood",
     title: "An audit shipped as a package",
-    body: "v1.0.0, MIT, config-driven, 24 unit tests, CI on every push with ruff, mypy and pytest. DOI 10.5281/zenodo.22009395. The findings live on the notebook page.",
+    body: "v1.0.0, MIT, config-driven, 24 unit tests, CI on every push with ruff, mypy and pytest. DOI 10.5281/zenodo.22009395. The findings live on the research page.",
     tags: ["pytest", "ruff", "mypy", "GitHub Actions"],
   },
   {
@@ -119,7 +119,7 @@ export const CURRENTLY = [
     title:
       "Measuring what quantised, approximate retrieval costs: FP32, FP16 and INT8 by Flat, HNSW and IVF-PQ, 27 runs on 16,795 chunks, with Jagrit Goel",
     meta: "minor project, Oct to Dec 2026 · no results yet",
-    href: "/#research",
+    href: "/research#studies",
   },
   {
     title:

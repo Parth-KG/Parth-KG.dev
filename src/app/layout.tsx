@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   creator: USER.displayName,
   openGraph: {
     siteName: SITE_INFO.name,
-    url: "/",
+    url: "/research",
     type: "profile",
     firstName: USER.firstName,
     lastName: USER.lastName,
@@ -25,7 +25,6 @@ export const metadata: Metadata = {
     images: [{ url: "/og.png", width: 1200, height: 630, alt: SITE_INFO.name }],
   },
   twitter: { card: "summary_large_image" },
-  alternates: { canonical: "/" },
 };
 
 export const viewport: Viewport = {

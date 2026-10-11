@@ -14,7 +14,7 @@ export function SiteHeader({
   sections,
 }: {
   /** Which of the two pages this is. */
-  current: "/" | "/workshop";
+  current: "/research" | "/production";
   /** In-page anchors for the desktop nav; the phone menu lists them too. */
   sections: NavItem[];
 }) {
@@ -25,7 +25,7 @@ export function SiteHeader({
           "screen-line-before screen-line-after mx-auto flex h-12 items-center gap-3 border-x border-edge px-3 after:z-1 md:max-w-3xl"
         )}
       >
-        <Link href="/" aria-label="Home" className="flex items-center text-foreground">
+        <Link href="/research" aria-label="Home" className="flex items-center text-foreground">
           <Mark className="h-6" />
         </Link>
 

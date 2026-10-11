@@ -6,10 +6,10 @@ import { ResearchItem } from "./research-item";
 
 export function Research() {
   return (
-    <Panel id="research">
+    <Panel id="studies">
       <PanelHeader>
         <PanelTitle>
-          Research
+          Studies
           <sup className="ml-1 font-mono text-sm text-muted-foreground select-none">
             ({RESEARCH.length})
           </sup>
