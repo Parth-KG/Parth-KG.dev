@@ -13,8 +13,9 @@ export const AWARDS: Award[] = [
     id: "hackblr-2026",
     title: "HackBLR 2026",
     prize: "Top 50 pan-India",
-    date: "2026",
-    grade: "500+ teams",
+    date: "2026-04",
+    grade: "500+ teams · offline round, Bengaluru, 26 April 2026 · Geek Room",
+    referenceLink: "/certificates/hackblr-2026-top-50.jpg",
   },
   {
     id: "dtu-invictus-2025",

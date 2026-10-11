@@ -1,7 +1,7 @@
 import type { Certification } from "../types/certifications";
 
 /**
- * Only course-level certificates. Dates and IDs are read off the
+ * Course-level certificates and the language test. Dates and IDs are read off the
  * certificates; the UI hides the date when it is empty.
  */
 export const CERTIFICATIONS: Certification[] = [
@@ -29,7 +29,14 @@ export const CERTIFICATIONS: Certification[] = [
     credentialID: "7fe6506c-caf0-41cb-85e2-6d80d7fcef4d",
     credentialURL: "https://cs50.harvard.edu/certificates/7fe6506c-caf0-41cb-85e2-6d80d7fcef4d",
   },
+  {
+    title: "Japanese Language NAT-TEST, Level 5Q (N5 equivalent)",
+    issuer: "NAT-TEST Steering Committee, New Delhi",
+    issueDate: "2026-04-15",
+    credentialID: "26040048050173",
+    credentialURL: "/certificates/nat-test-5q-2026.jpg",
+  },
 ];
 
 export const LANGUAGES =
-  "English, medium of instruction · Hindi, native · Japanese, NAT-Test 5Q held, working toward N4";
+  "English, medium of instruction · Hindi, native · Japanese, NAT-Test 5Q (N5 equivalent) passed April 2026, working toward N4";

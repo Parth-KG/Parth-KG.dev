@@ -12,7 +12,7 @@ export const EXPERIENCES: Experience[] = [
         employmentType: "Internship",
         icon: "code",
         description:
-          "Selected by competitive interview. Proposed and ran the evaluation audit of a brain-MRI classifier: leakage, dataset independence, corruption robustness, calibration and label-free mitigation. Result: the `neuroscan-ood` package (v1.0.0, MIT, 24 unit tests, CI with ruff, mypy and pytest, DOI 10.5281/zenodo.22009395) and a recommendation letter from the supervising scientist.",
+          "Selected by competitive interview. Proposed and ran the evaluation audit of a brain-MRI classifier: leakage, dataset independence, corruption robustness, calibration and label-free mitigation. Result: the `neuroscan-ood` package (v1.0.0, MIT, 24 unit tests, CI with ruff, mypy and pytest, DOI 10.5281/zenodo.22009395) and a recommendation letter from the supervising scientist. [Training certificate](/certificates/sspl-drdo-internship-completion-2026.jpg)",
         skills: ["PyTorch", "timm", "pytest", "GitHub Actions", "HDF5"],
         isExpanded: true,
       },
@@ -29,7 +29,7 @@ export const EXPERIENCES: Experience[] = [
         employmentType: "Internship",
         icon: "code",
         description:
-          "A Python and BeautifulSoup scraper for competitor hotel and flight prices that ran daily with retry and failure handling, removing 15+ hours a week of manual data entry. Pandas analysis of seasonal pricing and a Streamlit dashboard the marketing team opened every day.",
+          "A Python and BeautifulSoup scraper for competitor hotel and flight prices that ran daily with retry and failure handling, removing 15+ hours a week of manual data entry. Pandas analysis of seasonal pricing and a Streamlit dashboard the marketing team opened every day. [Completion letter](/certificates/satf-internship-completion-2025.jpg)",
         skills: ["Python", "BeautifulSoup", "Pandas", "Streamlit"],
       },
     ],
