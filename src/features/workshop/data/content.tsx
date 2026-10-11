@@ -1,0 +1,130 @@
+import { Icons } from "@/components/icons";
+
+import type { LampItem } from "../components/lamp-grid";
+import type { Strip } from "../components/strip-reel";
+import type { TermLine } from "../components/terminal";
+
+/**
+ * Illustrative session. The tool outputs are what those tools print, but
+ * this transcript was written, not captured. Replace with real output
+ * before launch.
+ */
+export const TERMINAL_TITLE = "parth@workshop · illustrative session";
+export const TERMINAL_SCRIPT: TermLine[] = [
+  { kind: "cmd", text: "cd neuroscan-ood && pytest -q" },
+  { kind: "ok", text: "24 passed" },
+  { kind: "cmd", text: "ruff check . && mypy src" },
+  { kind: "ok", text: "All checks passed!  Success: no issues found" },
+  { kind: "dim", text: "  CI runs the same three on every push" },
+  { kind: "cmd", text: 'python -m tota "kaisa hai tu"' },
+  { kind: "out", text: "How are you?" },
+  { kind: "dim", text: "  one engine; Telegram, WhatsApp and Discord are adapters" },
+  { kind: "cmd", text: "cd MeraPaisa && ./gradlew testDebugUnitTest connectedDebugAndroidTest" },
+  { kind: "ok", text: "444 JVM + 192 device · BUILD SUCCESSFUL" },
+  { kind: "cmd", text: "git describe --tags" },
+  { kind: "out", text: "v3.3.0" },
+  { kind: "dim", text: "  v1.0.0 in May 2026; ten schema versions since, none destructive" },
+];
+
+export const PRODUCTS: LampItem[] = [
+  {
+    id: "sarkari",
+    kicker: "Team of four · Top 4, Agent{a}thon 2026",
+    title: "Sarkari-Sahayak",
+    body: "Voice and chat over 3,397 welfare schemes, from a keypad phone with no internet. The model answers only through a search tool, never from memory.",
+    href: "https://github.com/Parth-KG/Sarkari-Sahayak",
+    icon: <Icons.project className="size-7" />,
+  },
+  {
+    id: "tota",
+    kicker: "Solo · live on three platforms",
+    title: "Tota",
+    body: "Corrects English, translates Hindi and Hinglish, by text or voice note, on Telegram, WhatsApp and Discord. The engine never imports a chat platform.",
+    href: "https://github.com/Parth-KG/lang-helper-bot",
+    icon: <Icons.markdown className="size-7" />,
+  },
+  {
+    id: "merapaisa",
+    kicker: "Solo · Kotlin · v1.0.0 to v3.3.0",
+    title: "MeraPaisa",
+    body: "Who owes whom, with no account and no server. Money as whole minor units, every balance a SUM, ten schema versions with tested migrations, 444 JVM and 192 device tests, ten themes.",
+    href: "https://github.com/Parth-KG/MeraPaisa",
+    icon: <Icons.contrast className="size-7" />,
+  },
+  {
+    id: "mnist",
+    kicker: "NumPy only · 784 → 64 → 10",
+    title: "A network by hand",
+    body: "Every gradient derived and coded by hand. 97.26% on MNIST; 2,000 epochs to 30 after inspecting the training loop.",
+    href: "https://github.com/Parth-KG/MultiClass-Digit-Classification",
+    icon: <Icons.json className="size-7" />,
+  },
+];
+
+/** Add `src: "/screens/<file>.png"` to each once the screenshots exist. */
+export const SCREENS: Strip[] = [
+  { label: "Sarkari-Sahayak · web chat" },
+  { label: "Sarkari-Sahayak · keypad phone flow" },
+  { label: "Tota on Telegram · voice in, voice out" },
+  { label: "MeraPaisa · split and rollback" },
+  { label: "neuroscan-ood · CI green, 24 tests" },
+];
+
+export const RECEIPTS = [
+  {
+    kicker: "Sarkari-Sahayak",
+    title: "Hybrid retrieval, grounded answers",
+    body: "Qdrant: BGE-M3 dense + BM25, fused by RRF, one point per scheme over 39-field records with zero nulls. Voice: Twilio over SIP into LiveKit, Pipecat with VAD and turn detection, Sarvam STT and TTS, gpt-oss-20b. Chat: stateless FastAPI on gpt-oss-120b. Idempotent, resumable ingestion.",
+    tags: ["Qdrant", "BGE-M3", "RRF", "FastAPI"],
+  },
+  {
+    kicker: "neuroscan-ood",
+    title: "An audit shipped as a package",
+    body: "v1.0.0, MIT, config-driven, 24 unit tests, CI on every push with ruff, mypy and pytest. DOI 10.5281/zenodo.22009395. The findings live on the notebook page.",
+    tags: ["pytest", "ruff", "mypy", "GitHub Actions"],
+  },
+  {
+    kicker: "MeraPaisa",
+    title: "No floats in money, no stored balance, no server",
+    body: "Whole minor units; every balance a SUM over entries. Ten schema versions, every migration tested against a seeded database, never a destructive fallback. The updater refuses an APK signed by a different key. Update links keep the ledger after the #, so the host never sees it. v3.3.0 on 10 Oct 2026; 444 JVM and 192 device tests.",
+    tags: ["Kotlin", "Compose", "Room", "R8 · 2.7 MB"],
+  },
+  {
+    kicker: "Price scraper · South Asia Travel Factory",
+    title: "Ran unattended, daily",
+    body: "Python and BeautifulSoup with retry and failure handling; Pandas for seasonal pricing; a Streamlit dashboard the marketing team opened every day. Removed 15+ hours a week of manual entry.",
+    tags: ["BeautifulSoup", "Pandas", "Streamlit"],
+  },
+];
+
+export const STATS = [
+  { value: 3397, label: "welfare schemes" },
+  { value: 636, label: "tests in MeraPaisa · 444 JVM + 192 device" },
+  { value: 24, label: "unit tests in neuroscan-ood" },
+  { value: 18, label: "posts on Hashnode" },
+];
+
+export const CURRENTLY = [
+  {
+    title: "Writing a RAG pipeline in public: Days 15 to 19, next up agentic RAG",
+    meta: "My Journey with Machine Learning · Hashnode",
+    href: "https://parthkg.hashnode.dev",
+  },
+  {
+    title: "Extending neuroscan-ood toward external validation across acquisition sources",
+    meta: "GitHub",
+    href: "https://github.com/Parth-KG/neuroscan-ood",
+  },
+  {
+    title:
+      "Measuring what quantised, approximate retrieval costs: FP32, FP16 and INT8 by Flat, HNSW and IVF-PQ, 27 runs on 16,795 chunks, with Jagrit Goel",
+    meta: "minor project, Oct to Dec 2026 · no results yet",
+    href: "/#research",
+  },
+  {
+    title:
+      "MeraPaisa v3.3.0 shipped 10 Oct: clearer buttons and a safer lock. Next: photos in backups, then a rework of update links",
+    meta: "GitHub releases",
+    href: "https://github.com/Parth-KG/MeraPaisa/releases/latest",
+  },
+];
