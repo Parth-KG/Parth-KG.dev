@@ -6,8 +6,11 @@ export const AWARDS: Award[] = [
     title: "Agent{a}thon 2026",
     prize: "Top 4",
     date: "2026-06",
-    grade: "Open Innovation Track",
-    description: "With Sarkari-Sahayak, built end to end in a team of four.",
+    grade: "Open Innovation Track · Nerds Room at the Paytm office, Noida, 27 June 2026",
+    description:
+      "With Sarkari-Sahayak, built end to end in a team of four. The organisers issued participation certificates only; the Top 4 placement was announced at the event.",
+    referenceLink: "/certificates/agentathon-2026-participation.jpg",
+    referenceLabel: "View participation certificate",
   },
   {
     id: "hackblr-2026",
