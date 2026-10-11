@@ -19,17 +19,19 @@ export const AWARDS: Award[] = [
   {
     id: "dtu-invictus-2025",
     title: "DTU Invictus 2025",
-    prize: "2nd Runner-Up",
-    date: "2025",
-    grade: "RoboSoccer",
+    prize: "3rd position",
+    date: "2025-02",
+    grade: "Robosoccer · Delhi Technological University, 15 to 18 February 2025",
+    referenceLink: "/certificates/dtu-invictus-2025-robosoccer.jpg",
   },
   {
     id: "genesis-2k26",
     title: "Event Coordinator, Genesis 2K26",
     prize: "Logistics and scheduling",
     date: "2026-02",
-    grade: "Two-day, multi-venue cultural fest of MSGI",
+    grade: "Annual cultural fest of MSGI, 11 and 12 February 2026",
     description:
       "Ran logistics, scheduling and on-ground execution across a two-day, multi-venue event: registration desks, participant flow, and live rescheduling when sessions overran.",
+    referenceLink: "/certificates/genesis-2k26-event-coordinator.jpg",
   },
 ];
