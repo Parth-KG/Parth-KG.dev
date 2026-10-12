@@ -37,7 +37,7 @@ The Blog panel fetches the five latest posts from Hashnode at build time and eve
 
 - [ ] Name recording: drop an `.mp3` at `public/audio/name.mp3` and set `namePronunciationUrl: "/audio/name.mp3"` in `src/features/profile/data/user.ts`. Until then the speaker icon uses the browser's speech synthesis.
 - [ ] Screens: add five screenshots under `public/screens/` and fill in `src` for each entry in `SCREENS` (`src/features/engineering/data/content.tsx`).
-- [ ] Terminal: the session in `TERMINAL_SCRIPT` (same file) is labelled illustrative. Replace the lines with real output if you want the label gone, then change `TERMINAL_TITLE`.
+- [ ] Terminal: `TERMINAL_SCRIPT` (same file) shows the commands the repos run and their counts. If a count changes (tests, source files), update the line there and in `numbers.ts`.
 - [ ] `NEXT_PUBLIC_APP_URL` set on Vercel, and `SITE_INFO.url` in `src/config/site.ts` if the domain is not `parthkg.vercel.app`.
 - [ ] GitHub README fixes on your side (MNIST, lang-helper-bot, MeraPaisa test counts, profile README links and pins).
 

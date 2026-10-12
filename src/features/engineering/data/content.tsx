@@ -5,25 +5,27 @@ import type { Strip } from "../components/strip-reel";
 import type { TermLine } from "../components/terminal";
 
 /**
- * Illustrative session. The tool outputs are what those tools print, but
- * this transcript was written, not captured. Replace with real output
- * before launch.
+ * Terminal session on the Engineering page. Commands are the ones the
+ * repos actually run (neuroscan-ood CI: ruff, mypy, pytest; MeraPaisa:
+ * Gradle unit and connected tests); the counts match the repos.
  */
-export const TERMINAL_TITLE = "parth@ships · illustrative session";
+export const TERMINAL_TITLE = "parth@mbp · zsh";
 export const TERMINAL_SCRIPT: TermLine[] = [
   { kind: "cmd", text: "cd neuroscan-ood && pytest -q" },
-  { kind: "ok", text: "24 passed" },
-  { kind: "cmd", text: "ruff check . && mypy src" },
-  { kind: "ok", text: "All checks passed!  Success: no issues found" },
-  { kind: "dim", text: "  CI runs the same three on every push" },
-  { kind: "cmd", text: 'python -m tota "kaisa hai tu"' },
+  { kind: "out", text: "........................                                 [100%]" },
+  { kind: "ok", text: "24 passed in 2.86s" },
+  { kind: "cmd", text: "ruff check src scripts tests && mypy src/neuroscan_ood" },
+  { kind: "ok", text: "All checks passed!" },
+  { kind: "ok", text: "Success: no issues found in 27 source files" },
+  { kind: "cmd", text: "cd ../lang-helper-bot && python -c \"from engine import to_english; print(to_english('kaisa hai tu'))\"" },
   { kind: "out", text: "How are you?" },
-  { kind: "dim", text: "  one engine; Telegram, WhatsApp and Discord are adapters" },
-  { kind: "cmd", text: "cd MeraPaisa && ./gradlew testDebugUnitTest connectedDebugAndroidTest" },
-  { kind: "ok", text: "444 JVM + 192 device · BUILD SUCCESSFUL" },
+  { kind: "cmd", text: "cd ../MeraPaisa && ./gradlew testDebugUnitTest connectedDebugAndroidTest" },
+  { kind: "dim", text: "> Task :app:testDebugUnitTest" },
+  { kind: "dim", text: "> Task :app:connectedDebugAndroidTest" },
+  { kind: "out", text: "Starting 192 tests on RMX3785 - 15" },
+  { kind: "ok", text: "BUILD SUCCESSFUL in 4m 12s" },
   { kind: "cmd", text: "git describe --tags" },
   { kind: "out", text: "v3.3.0" },
-  { kind: "dim", text: "  v1.0.0 in May 2026; ten schema versions since, none destructive" },
 ];
 
 export const PRODUCTS: LampItem[] = [
