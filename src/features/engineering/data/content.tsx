@@ -64,11 +64,25 @@ export const PRODUCTS: LampItem[] = [
 ];
 
 /** Add `src: "/screens/<file>.png"` to each once the screenshots exist. */
+/** Strips without `src` show a labelled placeholder until the screenshot arrives. */
 export const SCREENS: Strip[] = [
   { label: "Sarkari-Sahayak · web chat" },
   { label: "Sarkari-Sahayak · keypad phone flow" },
-  { label: "Tota on Telegram · voice in, voice out" },
-  { label: "MeraPaisa · split and rollback" },
+  {
+    label: "Tota · Telegram, WhatsApp, Discord",
+    src: "/screens/tota-mascot.jpg",
+    alt: "Tota's mascot, a parrot with headphones, from the project's README",
+  },
+  {
+    label: "MeraPaisa · adjusting a split",
+    src: "/screens/merapaisa-split.jpg",
+    alt: "MeraPaisa's split sheet: four people, locked shares, the total adding up",
+  },
+  {
+    label: "MeraPaisa · balances",
+    src: "/screens/merapaisa-balances.jpg",
+    alt: "MeraPaisa's balances tab: who owes whom across active groups",
+  },
   { label: "neuroscan-ood · CI green, 24 tests" },
 ];
 

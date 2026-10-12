@@ -79,6 +79,7 @@ export function StripReel({ items, className }: { items: Strip[]; className?: st
             <span
               className={cn(
                 "relative font-mono text-[11px] tracking-[.08em] text-foreground uppercase transition-all",
+                s.src && "rounded-md bg-background/85 px-2 py-1 backdrop-blur-sm",
                 isOpen ? "" : "rotate-180 [writing-mode:vertical-rl] max-sm:rotate-0 max-sm:[writing-mode:horizontal-tb]"
               )}
             >

@@ -112,7 +112,7 @@ export default function EngineeringPage() {
           <Panel id="screens">
             <PanelHeader className="flex flex-wrap items-end justify-between gap-2">
               <PanelTitle>Screens</PanelTitle>
-              <span className="pb-2 font-mono text-xs text-muted-foreground">placeholders until the screenshots arrive</span>
+              <span className="pb-2 font-mono text-xs text-muted-foreground">three to come</span>
             </PanelHeader>
             <PanelContent>
               <StripReel items={SCREENS} />
