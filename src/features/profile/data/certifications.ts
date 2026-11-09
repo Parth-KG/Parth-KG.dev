@@ -2,24 +2,18 @@ import type { Certification } from "../types/certifications";
 
 /**
  * Course-level certificates and the language test. Dates and IDs are read off the
- * certificates; the UI hides the date when it is empty.
+ * certificates; the UI hides the date when it is empty. The specialization
+ * certificate covers Supervised ML, Advanced Learning Algorithms, and
+ * Unsupervised Learning, Recommenders, Reinforcement Learning.
  */
 export const CERTIFICATIONS: Certification[] = [
   {
-    title: "Advanced Learning Algorithms",
-    issuer: "DeepLearning.AI and Stanford Online, via Coursera",
+    title: "Machine Learning Specialization, three courses",
+    issuer: "DeepLearning.AI and Stanford Online, via Coursera · taught by Andrew Ng",
     issuerIconName: "coursera",
-    issueDate: "2026-08-21",
-    credentialID: "TI08CU6WEASZ",
-    credentialURL: "https://coursera.org/verify/TI08CU6WEASZ",
-  },
-  {
-    title: "Supervised Machine Learning: Regression and Classification",
-    issuer: "DeepLearning.AI and Stanford Online, via Coursera",
-    issuerIconName: "coursera",
-    issueDate: "2026-01-26",
-    credentialID: "EKE6L66A44QM",
-    credentialURL: "https://coursera.org/verify/EKE6L66A44QM",
+    issueDate: "2026-11-09",
+    credentialID: "3Z4TLGBHW4WV",
+    credentialURL: "https://coursera.org/verify/specialization/3Z4TLGBHW4WV",
   },
   {
     title: "CS50x: ten problem sets and a final project",
