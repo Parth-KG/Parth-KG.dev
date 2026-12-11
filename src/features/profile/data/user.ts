@@ -11,10 +11,10 @@ export const USER: User = {
   username: "Parth-KG",
   gender: "male",
   pronouns: "he/him",
-  bio: "I check whether the number is real. Final-year B.Tech IT (Minor in AI/ML) at MSIT, GGSIPU. Research intern at SSPL, DRDO, summer 2026. First author of a flood-damage paper under revision at PAUL 2026.",
+  bio: "I check whether the number is real. Final-year B.Tech IT (Minor in AI/ML) at MSIT, GGSIPU. Research intern at SSPL, DRDO, summer 2026. First author of a flood-damage paper presented at PAUL 2026.",
   flipSentences: [
     "I check whether the number is real.",
-    "First author: flood-damage prediction in Japan, under revision at PAUL 2026.",
+    "First author: flood-damage prediction in Japan, presented at PAUL 2026.",
     "Audited a 95% brain-MRI benchmark at SSPL, DRDO. 5.8 points were leakage.",
     "Final year, B.Tech IT at MSIT. Aiming at a Japan master's, October 2027.",
   ],

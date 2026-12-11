@@ -25,7 +25,7 @@ import { RESEARCH_INTRO } from "@/features/profile/data/user";
 export const metadata: Metadata = {
   title: { absolute: "Parth Krishan Goswami · Research" },
   description:
-    "Research: an evaluation audit of a brain-MRI classifier at SSPL, DRDO, and a flood-damage paper under revision at PAUL 2026. Distribution shift, calibration and evaluation design.",
+    "Research: an evaluation audit of a brain-MRI classifier at SSPL, DRDO, and a flood-damage paper presented at PAUL 2026. Distribution shift, calibration and evaluation design.",
   alternates: { canonical: "/research" },
   openGraph: {
     url: "/research",

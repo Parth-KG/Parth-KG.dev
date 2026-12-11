@@ -73,12 +73,15 @@ export const FLOOD = {
   preprintDoi: "10.5281/zenodo.20084689",
   repo: "https://github.com/Parth-KG/Flood-Prediction",
   citation:
-    'P. K. Goswami, J. Arora and Indu, "A Head-to-Head Study of Ensemble and Deep Learning Algorithms for Flood Damage Prediction in Japan." Under revision, PAUL 2026. Earlier preprint: doi:10.5281/zenodo.20084689.',
-  bibtex: `@unpublished{goswami2026flood,
-  author = {Goswami, Parth Krishan and Arora, Jyoti and Indu},
-  title  = {A Head-to-Head Study of Ensemble and Deep Learning Algorithms for Flood Damage Prediction in Japan},
-  note   = {Under revision, PAUL 2026. Earlier preprint: doi:10.5281/zenodo.20084689},
-  year   = {2026}
+    'P. K. Goswami, J. Arora and Indu, "A Head-to-Head Study of Ensemble and Deep Learning Algorithms for Flood Damage Prediction in Japan." Presented at the 9th International Conference on Pattern Analysis, Understanding and Learning (PAUL 2026), Poornima University, Jaipur, 3 to 5 December 2026. Earlier preprint: doi:10.5281/zenodo.20084689.',
+  bibtex: `@inproceedings{goswami2026flood,
+  author    = {Goswami, Parth Krishan and Arora, Jyoti and Indu},
+  title     = {A Head-to-Head Study of Ensemble and Deep Learning Algorithms for Flood Damage Prediction in Japan},
+  booktitle = {9th International Conference on Pattern Analysis, Understanding and Learning (PAUL 2026)},
+  address   = {Jaipur, India},
+  month     = dec,
+  year      = {2026},
+  note      = {Earlier preprint: doi:10.5281/zenodo.20084689}
 }`,
 } as const;
 
