@@ -133,7 +133,7 @@ export const CURRENTLY = [
     href: "https://parthkg.hashnode.dev",
   },
   {
-    title: "Langgap: does vector compression treat all languages equally? With Jagrit Goel.",
+    title: "Langgap: does vector compression treat all languages equally?",
     meta: "Manuscript in preparation",
     href: "https://github.com/Parth-KG/langgap",
   },
