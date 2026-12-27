@@ -44,7 +44,7 @@ export function StripReel({ items, className }: { items: Strip[]; className?: st
           {current.code ? (
             <div className="absolute inset-0 flex flex-col bg-background">
               <div className="border-b border-edge px-4 py-2 font-mono text-xs text-muted-foreground">{current.code.file}</div>
-              <pre className="grow overflow-auto p-4 font-mono text-[11.5px] leading-[1.5] text-foreground/90">
+              <pre className="grow overflow-auto p-4 font-mono text-xs leading-[1.5] text-foreground/90">
                 <code>{current.code.text}</code>
               </pre>
             </div>
@@ -76,13 +76,17 @@ export function StripReel({ items, className }: { items: Strip[]; className?: st
                 )}
               >
                 {s.code ? (
-                  <span className="absolute inset-0 flex items-center justify-center bg-background text-muted-foreground">
-                    <CodeIcon className="size-5" aria-hidden />
+                  <span aria-hidden className="absolute inset-0 block overflow-hidden bg-background p-1.5 text-left">
+                    {/* A tiny picture of the code itself, so the thumbnail doesn't read as empty. */}
+                    <span className="block font-mono text-[4.5px] leading-[1.45] whitespace-pre text-muted-foreground">
+                      {s.code.text.split("\n").slice(0, 24).join("\n")}
+                    </span>
+                    <CodeIcon className="absolute right-1 bottom-1 size-3.5 rounded-sm bg-background text-foreground" />
                   </span>
                 ) : s.src ? (
-                  <Picture s={{ ...s, alt: "" }} sizes="160px" fit="object-cover" />
+                  <Picture s={{ ...s, alt: "" }} sizes="160px" fit="object-cover object-left-top" />
                 ) : (
-                  <span className="absolute inset-0 flex items-center justify-center font-mono text-[10px] text-muted-foreground uppercase">
+                  <span className="absolute inset-0 flex items-center justify-center font-mono text-xs text-muted-foreground uppercase">
                     pending
                   </span>
                 )}

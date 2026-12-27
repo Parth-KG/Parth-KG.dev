@@ -26,7 +26,7 @@ export async function Blog() {
                   {p.title}
                 </span>
                 <br />
-                <time className="text-[11px] tracking-wide text-muted-foreground uppercase">
+                <time className="text-xs tracking-wide text-muted-foreground uppercase">
                   {new Date(p.publishedAt).toLocaleDateString("en-GB", {
                     year: "numeric",
                     month: "short",

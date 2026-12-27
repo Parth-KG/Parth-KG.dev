@@ -91,12 +91,12 @@ export function LampGrid({
                 onPointerLeave={(e) => e.pointerType === "mouse" && pick(null)}
                 onFocus={() => pick(item.id)}
                 onBlur={() => pick(null)}
-                className="relative flex h-full min-h-[200px] flex-col gap-2 p-5 outline-offset-[-4px]"
+                className="relative flex h-full min-h-[200px] flex-col gap-2 p-4 outline-offset-[-4px]"
               >
                 {item.icon && (
                   <motion.div
                     aria-hidden="true"
-                    className="pointer-events-none absolute top-5 right-5 size-7 text-muted-foreground"
+                    className="pointer-events-none absolute top-4 right-4 size-7 text-muted-foreground"
                     initial={false}
                     animate={{ opacity: isLit ? 1 : dim ? 0.32 : 0.6, scale: isLit ? 1.08 : 1 }}
                     transition={reduce ? { duration: 0 } : { duration: 0.6, ease: EASE_EXPO }}
@@ -105,7 +105,7 @@ export function LampGrid({
                   </motion.div>
                 )}
 
-                <p className="pr-10 font-mono text-[11px] tracking-[.08em] text-muted-foreground uppercase">
+                <p className="pr-10 font-mono text-xs tracking-[.08em] text-muted-foreground uppercase">
                   {item.kicker}
                 </p>
                 <h3 className={cn("text-lg leading-snug font-medium underline-offset-4", isLit && "underline")}>

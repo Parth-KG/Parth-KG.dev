@@ -45,7 +45,7 @@ export function LeakageChart() {
       viewBox={`0 0 ${W} 260`}
       role="img"
       aria-label={`Accuracy under four evaluation conditions: ${bars.map((b) => b.v).join(", ")} percent`}
-      className="block h-auto w-full"
+      className="block h-auto w-full slashed-zero"
       style={{ fontFamily: FONT }}
     >
       <Grid labels={["100", "50", "0"]} />
@@ -97,7 +97,7 @@ export function CorruptionChart() {
       viewBox={`0 0 ${W} 260`}
       role="img"
       aria-label={`Accuracy at corruption severity 5 by family: ${SSPL.families.map((f) => `${f.label} ${f.acc}`).join(", ")} percent; clean ${SSPL.cleanAcc}`}
-      className="block h-auto w-full"
+      className="block h-auto w-full slashed-zero"
       style={{ fontFamily: FONT }}
     >
       <Grid labels={["100", "50", "0"]} />
@@ -148,7 +148,7 @@ export function FloodChart() {
       viewBox={`0 0 ${W} 260`}
       role="img"
       aria-label={`Flood damage prediction, RMSE by model, holdout and rolling origin: ${FLOOD.models.map((m) => `${m.label} ${m.rmse} and ${m.roll}`).join("; ")}`}
-      className="block h-auto w-full"
+      className="block h-auto w-full slashed-zero"
       style={{ fontFamily: FONT }}
     >
       <Grid labels={["1.0", "0.8", "0.6"]} />

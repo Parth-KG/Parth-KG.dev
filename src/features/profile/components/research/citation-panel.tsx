@@ -1,7 +1,7 @@
 "use client";
 
 import { CheckIcon, CopyIcon } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -12,18 +12,26 @@ export function CitationPanel({
   citation: { text: string; bibtex: string; preprintDoi: string };
 }) {
   const [tab, setTab] = useState<"text" | "bibtex">("text");
-  const [copied, setCopied] = useState(false);
+  const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
+  const resetTimer = useRef<number | undefined>(undefined);
+
+  useEffect(() => () => window.clearTimeout(resetTimer.current), []);
 
   const copy = async () => {
     const value = tab === "text" ? citation.text : citation.bibtex;
+    let ok = false;
     try {
       await navigator.clipboard.writeText(value);
+      ok = true;
     } catch {
-      /* clipboard blocked: the text is still selectable below */
+      /* clipboard blocked or missing: say so below, the text is still selectable */
     }
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1600);
+    setCopyState(ok ? "copied" : "failed");
+    window.clearTimeout(resetTimer.current);
+    resetTimer.current = window.setTimeout(() => setCopyState("idle"), ok ? 1600 : 8000);
   };
+
+  const copied = copyState === "copied";
 
   return (
     <div className="overflow-hidden rounded-lg border border-edge">
@@ -49,6 +57,14 @@ export function CitationPanel({
           {copied ? <CheckIcon /> : <CopyIcon />}
           {copied ? "Copied" : "Copy citation"}
         </Button>
+      </div>
+      {/* Always mounted, so a screen reader announces the message when it appears. */}
+      <div role="status" aria-live="polite">
+        {copyState === "failed" && (
+          <p className="border-b border-edge px-3 py-2 font-mono text-xs text-foreground">
+            Copy did not work in this browser. Select the citation below and copy it by hand.
+          </p>
+        )}
       </div>
       <pre className="overflow-x-auto p-3 font-mono text-xs leading-relaxed whitespace-pre-wrap text-code-foreground">
         {tab === "text" ? citation.text : citation.bibtex}

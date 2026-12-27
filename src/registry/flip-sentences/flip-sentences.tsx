@@ -51,33 +51,43 @@ export function FlipSentences({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sentences]);
 
+  const sentenceClassName = cn(
+    "col-start-1 row-start-1 font-mono text-sm text-balance text-muted-foreground select-none",
+    className
+  );
+
   return (
-    <AnimatePresence mode="wait" initial={false}>
-      <motion.p
-        key={`current-sentence-${currentSentence}`}
-        className={cn(
-          "font-mono text-sm text-balance text-muted-foreground select-none",
-          className
-        )}
-        initial={{
-          y: 8,
-          opacity: 0,
-        }}
-        animate={{
-          y: 0,
-          opacity: 1,
-        }}
-        exit={{
-          y: -8,
-          opacity: 0,
-        }}
-        transition={{
-          duration: 0.3,
-          ease: "linear",
-        }}
-      >
-        {sentences[currentSentence]}
-      </motion.p>
-    </AnimatePresence>
+    <div className="grid">
+      {/* Every sentence, invisible, in the one grid cell: the cell is always as tall as the tallest, so nothing around it moves when a sentence wraps. */}
+      {sentences.map((sentence) => (
+        <p key={sentence} aria-hidden className={cn(sentenceClassName, "invisible")}>
+          {sentence}
+        </p>
+      ))}
+      <AnimatePresence mode="wait" initial={false}>
+        <motion.p
+          key={`current-sentence-${currentSentence}`}
+          className={sentenceClassName}
+          initial={{
+            y: 8,
+            opacity: 0,
+          }}
+          animate={{
+            y: 0,
+            opacity: 1,
+          }}
+          exit={{
+            y: -8,
+            opacity: 0,
+          }}
+          transition={{
+            duration: 0.3,
+            ease: "linear",
+          }}
+        >
+          {sentences[currentSentence]}
+        </motion.p>
+      </AnimatePresence>
+    </div>
   );
 }

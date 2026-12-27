@@ -79,27 +79,39 @@ export function Terminal({
         <span className="size-2.5 rounded-full bg-muted-foreground/35" />
         <span className="ml-2 font-mono text-xs text-muted-foreground">{title}</span>
       </div>
-      <pre className="min-h-[232px] overflow-x-auto bg-code p-4 font-mono text-[13px] leading-[1.85] whitespace-pre-wrap">
-        {lines.map((l, i) => (
-          <div
-            key={i}
-            className={cn(
-              l.kind === "cmd" && "text-foreground",
-              l.kind === "out" && "text-muted-foreground",
-              l.kind === "ok" && "text-info",
-              l.kind === "dim" && "text-muted-foreground/70"
-            )}
-          >
-            {l.kind === "cmd" ? "→ " : ""}
-            {l.text}
-          </div>
-        ))}
-        {done && (
-          <span
-            aria-hidden
-            className="inline-block h-[1.1em] w-[7px] translate-y-[3px] bg-muted-foreground motion-safe:animate-[caret_1.1s_step-end_infinite]"
-          />
-        )}
+      {/* The finished script sits invisibly in the same grid cell, so the box has its final height before the first character. */}
+      <pre className="grid min-h-[232px] overflow-x-auto bg-code p-4 font-mono text-[13px] leading-[1.85] whitespace-pre-wrap">
+        <div aria-hidden className="invisible col-start-1 row-start-1 min-w-0 select-none">
+          {script.map((l, i) => (
+            <div key={i}>
+              {l.kind === "cmd" ? "→ " : ""}
+              {l.text}
+            </div>
+          ))}
+          <span className="inline-block h-[1.1em] w-[7px] translate-y-[3px]" />
+        </div>
+        <div className="col-start-1 row-start-1 min-w-0">
+          {lines.map((l, i) => (
+            <div
+              key={i}
+              className={cn(
+                l.kind === "cmd" && "text-foreground",
+                l.kind === "out" && "text-muted-foreground",
+                l.kind === "ok" && "text-info-text",
+                l.kind === "dim" && "text-muted-foreground"
+              )}
+            >
+              {l.kind === "cmd" ? "→ " : ""}
+              {l.text}
+            </div>
+          ))}
+          {done && (
+            <span
+              aria-hidden
+              className="inline-block h-[1.1em] w-[7px] translate-y-[3px] bg-muted-foreground motion-safe:animate-[caret_1.1s_step-end_infinite]"
+            />
+          )}
+        </div>
       </pre>
     </div>
   );

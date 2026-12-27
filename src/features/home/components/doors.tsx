@@ -26,7 +26,7 @@ export function Doors() {
               <Link
                 href={d.href}
                 className={cn(
-                  "group/door relative flex h-full flex-col gap-3 p-5 outline-offset-[-4px] transition-colors",
+                  "group/door relative flex h-full flex-col gap-3 p-4 outline-offset-[-4px] transition-colors",
                   "hover:bg-info/[0.04] focus-visible:bg-info/[0.04] dark:hover:bg-info/[0.07] dark:focus-visible:bg-info/[0.07]"
                 )}
               >

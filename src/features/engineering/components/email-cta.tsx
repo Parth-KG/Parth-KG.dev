@@ -14,7 +14,7 @@ export function EmailCta({ email }: { email: string }) {
   return (
     <Magnetic reach={60} pull={6}>
       <ClickSpark color="var(--muted-foreground)" count={10} size={12} radius={28} duration={500}>
-        <Button asChild size="lg" className="from-[oklch(0.72_0.16_245)] to-info text-white hover:to-[oklch(0.62_0.17_245)] dark:from-[oklch(0.72_0.16_245)] dark:to-info dark:hover:to-[oklch(0.62_0.17_245)]">
+        <Button asChild size="lg" className="from-[oklch(0.72_0.16_245)] to-info text-zinc-950 text-shadow-none hover:text-zinc-950 hover:to-[oklch(0.62_0.17_245)] dark:from-[oklch(0.72_0.16_245)] dark:to-info dark:hover:to-[oklch(0.62_0.17_245)]">
           <a href={isClient ? `mailto:${address}` : "#"}>{isClient ? address : "Email me"}</a>
         </Button>
       </ClickSpark>

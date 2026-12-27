@@ -5,7 +5,7 @@ import { EmailItem } from "@/features/profile/components/overview/email-item";
 import { IntroItem } from "@/features/profile/components/overview/intro-item";
 import { PronounceMyName } from "@/features/profile/components/pronounce-my-name";
 import { VerifiedIcon } from "@/features/profile/components/verified-icon";
-import { EDUCATION_LINE, USER } from "@/features/profile/data/user";
+import { AVAILABILITY, EDUCATION_LINE, USER } from "@/features/profile/data/user";
 import { cn } from "@/lib/utils";
 
 import { HOME_INTRO, HOME_TAGLINE } from "../data/content";
@@ -39,7 +39,7 @@ export function HomeHero() {
       <div className="flex flex-col gap-4 px-4 sm:flex-row sm:items-end sm:gap-6">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          className="-mt-16 size-36 shrink-0 rounded-2xl ring-4 ring-background select-none sm:-mt-20 sm:size-48"
+          className="relative z-10 -mt-16 size-36 shrink-0 rounded-2xl ring-4 ring-background select-none sm:-mt-20 sm:size-48"
           alt={`${USER.displayName}, in front of a painted mural`}
           src={USER.avatar}
           width={192}
@@ -64,7 +64,9 @@ export function HomeHero() {
         </div>
       </div>
 
-      <p className="max-w-[66ch] px-4 pt-4 pb-4 font-mono text-sm leading-relaxed text-foreground/90">{HOME_INTRO}</p>
+      <p className="max-w-[66ch] px-4 pt-4 text-base leading-snug font-medium text-balance">{AVAILABILITY}</p>
+
+      <p className="max-w-[66ch] px-4 pt-3 pb-4 font-mono text-sm leading-relaxed text-foreground/90">{HOME_INTRO}</p>
 
       <div className="flex flex-col gap-2 border-t border-edge px-4 py-3 sm:flex-row sm:flex-wrap sm:gap-x-8">
         <IntroItem icon={GraduationCapIcon} content={EDUCATION_LINE} />

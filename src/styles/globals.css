@@ -27,6 +27,7 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-info: var(--info);
+  --color-info-text: var(--info-text);
   --color-success: var(--success);
   --color-destructive: var(--destructive);
   --color-link: var(--link);
@@ -129,10 +130,14 @@
   /* zinc-200 */
   --input: oklch(0.92 0.004 286.32);
 
-  /* zinc-400 */
-  --ring: oklch(0.705 0.015 286.067);
+  /* zinc-500: the focus outline, 3:1 or better on every surface */
+  --ring: oklch(0.552 0.016 285.938);
 
+  /* fills and icons */
   --info: oklch(0.67 0.17 244.98);
+
+  /* blue for text: --info is only 3:1 on white */
+  --info-text: var(--link);
 
   /* green-500 */
   --success: oklch(0.723 0.219 149.579);
@@ -220,8 +225,10 @@
   /* zinc-800 */
   --input: oklch(0.274 0.006 286.033);
 
-  /* zinc-500 */
-  --ring: oklch(0.552 0.016 285.938);
+  /* zinc-400 */
+  --ring: oklch(0.705 0.015 286.067);
+
+  --info-text: var(--info);
 
   /* green-500 */
   --success: oklch(0.723 0.219 149.579);
@@ -259,7 +266,20 @@
   ::before,
   ::backdrop,
   ::file-selector-button {
-    @apply border-border outline-ring/50;
+    @apply border-border outline-ring;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+  }
+
+  /* IBM Plex Mono draws a dotted zero unless asked for the slashed one. */
+  .font-mono,
+  pre,
+  code,
+  kbd,
+  samp {
+    font-variant-numeric: slashed-zero;
   }
 
   ::selection {

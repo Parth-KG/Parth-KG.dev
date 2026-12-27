@@ -140,7 +140,7 @@ function ResultsTable({ fig }: { fig: Fig }) {
           <tr><Td>Leaky split</Td><Td right>{SSPL.leakyAcc}%</Td><Td className="text-muted-foreground">Random split; slices from one patient on both sides; {SSPL.seeds} seeds, sd {SSPL.sdLeaky}</Td></tr>
           <tr><Td>Grouped split</Td><Td right>{SSPL.groupedAcc}%</Td><Td className="text-muted-foreground">Split by patient; gap {SSPL.gapPts} pts [{SSPL.gapCI[0]}, {SSPL.gapCI[1]}], paired t = {SSPL.pairedT}, p &lt; 0.001; sd {SSPL.sdGrouped}</Td></tr>
           <tr><Td>Corrupted</Td><Td right>{SSPL.corruptMeanAcc}%</Td><Td className="text-muted-foreground">Mean over six corruptions at severity 5; clean {SSPL.cleanAcc}%</Td></tr>
-          <tr><Td>Noise</Td><Td right className="font-medium text-info">{SSPL.families[5].acc}%</Td><Td className="text-muted-foreground">Worst corruption family; ECE {SSPL.eceClean} to {SSPL.eceNoise}</Td></tr>
+          <tr><Td>Noise</Td><Td right className="font-medium text-info-text">{SSPL.families[5].acc}%</Td><Td className="text-muted-foreground">Worst corruption family; ECE {SSPL.eceClean} to {SSPL.eceNoise}</Td></tr>
           <tr className="text-muted-foreground"><Td>AdaBN, no labels</Td><Td right>{SSPL.adabnFrom} → {SSPL.adabnTo}%</Td><Td>Severity 3; naive histogram equalisation fell to {SSPL.histEq}%</Td></tr>
           <tr className="text-muted-foreground"><Td>Refer least-confident {SSPL.referShare}</Td><Td right>{SSPL.referFrom} → {SSPL.referTo}%</Td><Td>Temperature scaling (T = {SSPL.temperature.toFixed(1)}): ECE {SSPL.tsEceFrom} → {SSPL.tsEceTo}</Td></tr>
         </tbody>
@@ -162,7 +162,7 @@ function ResultsTable({ fig }: { fig: Fig }) {
           {SSPL.families.map((f) => (
             <tr key={f.key}>
               <Td>{f.label}</Td>
-              <Td right className={cn(f.key === "noise" && "font-medium text-info")}>{f.acc}%</Td>
+              <Td right className={cn(f.key === "noise" && "font-medium text-info-text")}>{f.acc}%</Td>
               <Td className="text-muted-foreground">{f.note}</Td>
             </tr>
           ))}
@@ -184,7 +184,7 @@ function ResultsTable({ fig }: { fig: Fig }) {
           <tr key={m.key}>
             <Td>{m.label}</Td>
             <Td right>{m.rmse.toFixed(3)} / {m.mae.toFixed(3)} / {m.r2.toFixed(3)}</Td>
-            <Td right className={cn(i < 2 && "font-medium text-info")}>{m.roll.toFixed(3)} ± {m.rollSd.toFixed(3)}</Td>
+            <Td right className={cn(i < 2 && "font-medium text-info-text")}>{m.roll.toFixed(3)} ± {m.rollSd.toFixed(3)}</Td>
           </tr>
         ))}
         <tr className="text-muted-foreground">

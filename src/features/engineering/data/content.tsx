@@ -31,7 +31,7 @@ export const PRODUCTS: LampItem[] = [
     id: "sarkari",
     kicker: "Team of four · Top 4, Agent{a}thon 2026",
     title: "Sarkari-Sahayak",
-    body: "A phone agent over 3,356 welfare schemes, in nine languages, from any keypad phone with no internet. The model answers only through six retrieval tools, never from memory.",
+    body: "A phone agent over 3,356 welfare schemes, in nine languages, from any keypad phone with no internet. The model answers only through six retrieval tools, never from memory. Nine-language version tested offline; not deployed at the moment.",
     href: "https://github.com/Parth-KG/Sarkari-Sahayak",
     icon: <Icons.project className="size-7" />,
   },
@@ -39,7 +39,7 @@ export const PRODUCTS: LampItem[] = [
     id: "placement-copilot",
     kicker: "Solo · live · FastAPI, Next.js, MCP",
     title: "Placement Copilot",
-    body: "Paste a campus placement notice; an agent extracts the facts, checks eligibility in plain Python, researches the company, scores the fit and asks before it saves anything. 98% field accuracy on 10 real notices.",
+    body: "Paste a campus placement notice; an agent extracts the facts, checks eligibility in plain Python, researches the company, scores the fit and asks before it saves anything. 98% field accuracy on 10 real notices (up from 88%; fixes were tuned on the same 10).",
     href: "https://placement-copilot-iota.vercel.app",
     icon: <Icons.json className="size-7" />,
   },
@@ -61,19 +61,18 @@ export const PRODUCTS: LampItem[] = [
   },
 ];
 
-/** Add `src: "/screens/<file>.png"` to each once the screenshots exist. */
+/** The call diagram that leads the Architecture section. Light and dark versions of one drawing. */
+export const SARKARI_DIAGRAM = {
+  src: "/screens/sarkari-architecture-light.jpg",
+  srcDark: "/screens/sarkari-architecture-dark.jpg",
+  alt: "Sarkari-Sahayak's call path: phone caller, Twilio and LiveKit, Pipecat, Sarvam speech-to-text, a language router, the LLM on Groq calling six retrieval tools over Weaviate hybrid search and a FlashRank reranker, then Sarvam text-to-speech back to the caller",
+};
+
 export const SCREENS: Strip[] = [
-  {
-    label: "Sarkari-Sahayak · one phone call, end to end",
-    src: "/screens/sarkari-architecture-light.jpg",
-    srcDark: "/screens/sarkari-architecture-dark.jpg",
-    alt: "Sarkari-Sahayak's call path: phone caller, Twilio and LiveKit, Pipecat, Sarvam speech-to-text, a language router, the LLM on Groq calling six retrieval tools over Weaviate hybrid search and a FlashRank reranker, then Sarvam text-to-speech back to the caller",
-  },
   {
     label: "Sarkari-Sahayak · search_schemes, the hybrid query",
     code: { file: "voice/retrieval/retriever.py", text: SARKARI_SEARCH_CODE },
   },
-
   {
     label: "Tota on Telegram · Hinglish in, English out",
     src: "/screens/tota-chat-light.jpg",
@@ -129,7 +128,7 @@ export const STATS = [
 
 export const CURRENTLY = [
   {
-    title: "Writing a RAG pipeline in public: Days 15 to 19, next up agentic RAG",
+    title: "Writing a RAG pipeline in public",
     meta: "My Journey with Machine Learning · Hashnode",
     href: "https://parthkg.hashnode.dev",
   },
@@ -140,9 +139,9 @@ export const CURRENTLY = [
   },
   {
     title:
-      "Measuring what quantised, approximate retrieval costs: FP32, FP16 and INT8 by Flat, HNSW and IVF-PQ, 27 runs on 16,795 chunks, with Jagrit Goel",
-    meta: "minor project, Oct to Dec 2026 · no results yet",
-    href: "/research#studies",
+      "Langgap: does vector compression treat all languages equally? 33 FAISS settings on 950,627 parallel passages in six languages, with Jagrit Goel.",
+    meta: "Manuscript in preparation",
+    href: "https://github.com/Parth-KG/langgap",
   },
   {
     title: "Placement Copilot: live, with an evaluation on 10 real campus notices",

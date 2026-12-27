@@ -1,7 +1,7 @@
 import { FingerprintIcon, GlobeIcon, GraduationCapIcon, MapPinIcon } from "lucide-react";
 
 import { Icons } from "@/components/icons";
-import { EDUCATION_LINE, ORCID, USER } from "@/features/profile/data/user";
+import { AVAILABILITY, EDUCATION_LINE, ORCID, USER } from "@/features/profile/data/user";
 
 import { Panel, PanelContent } from "../panel";
 import { EmailItem } from "./email-item";
@@ -27,6 +27,7 @@ export function Overview({ variant = "research" }: { variant?: "research" | "eng
           </>
         ) : (
           <>
+            <p className="pb-1 text-base leading-snug font-medium text-balance">{AVAILABILITY}</p>
             <IntroItem
               icon={Icons.project}
               content="Ships Python and ML systems · open to applied ML, research engineering and systems roles, Delhi NCR or remote"

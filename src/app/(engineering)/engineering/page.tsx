@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 
 import { PersonJsonLd } from "@/components/json-ld";
@@ -27,6 +28,7 @@ import {
   CURRENTLY,
   PRODUCTS,
   RECEIPTS,
+  SARKARI_DIAGRAM,
   SCREENS,
   STATS,
   TERMINAL_SCRIPT,
@@ -86,7 +88,6 @@ export default function EngineeringPage() {
                   ({PRODUCTS.length})
                 </sup>
               </PanelTitle>
-              <span className="pb-2 font-mono text-xs text-muted-foreground">one is lit · the light walks every 4.2s</span>
             </PanelHeader>
             <LampGrid items={PRODUCTS} />
           </Panel>
@@ -99,9 +100,26 @@ export default function EngineeringPage() {
             </PanelHeader>
             <PanelContent className="space-y-3">
               <p className="font-mono text-sm text-muted-foreground">
-                Tota: the engine never imports a platform.
-                <span className="max-sm:hidden"> Move the pointer; the adapters sit in front of the engine and pull apart.</span>
-                <span className="sm:hidden"> Three adapters in front, one engine behind, three services behind that.</span>
+                Sarkari-Sahayak: one phone call, end to end. The model answers only through six retrieval tools, never from memory.
+              </p>
+              <figure className="relative m-0 aspect-[4/3] overflow-hidden rounded-xl border border-edge bg-muted/40">
+                <Image
+                  src={SARKARI_DIAGRAM.src}
+                  alt={SARKARI_DIAGRAM.alt}
+                  fill
+                  sizes="(min-width: 768px) 736px, 100vw"
+                  className="object-contain dark:hidden"
+                />
+                <Image
+                  src={SARKARI_DIAGRAM.srcDark}
+                  alt={SARKARI_DIAGRAM.alt}
+                  fill
+                  sizes="(min-width: 768px) 736px, 100vw"
+                  className="hidden object-contain dark:block"
+                />
+              </figure>
+              <p className="pt-3 font-mono text-sm text-muted-foreground">
+                Tota: the engine never imports a platform. Three adapters in front, one engine behind, three services behind that.
               </p>
               <TotaDiagram />
             </PanelContent>
@@ -110,9 +128,8 @@ export default function EngineeringPage() {
 
           {/* Screens */}
           <Panel id="screens">
-            <PanelHeader className="flex flex-wrap items-end justify-between gap-2">
+            <PanelHeader>
               <PanelTitle>Screens</PanelTitle>
-              
             </PanelHeader>
             <PanelContent>
               <StripReel items={SCREENS} />
@@ -128,7 +145,7 @@ export default function EngineeringPage() {
             <PanelContent className="grid gap-4 sm:grid-cols-2">
               {RECEIPTS.map((r) => (
                 <TiltCard key={r.kicker} className="flex h-full flex-col gap-2.5 p-4">
-                  <span className="font-mono text-[11px] tracking-[.08em] text-muted-foreground uppercase">{r.kicker}</span>
+                  <span className="font-mono text-xs tracking-[.08em] text-muted-foreground uppercase">{r.kicker}</span>
                   <span className="font-medium">{r.title}</span>
                   <p className="font-mono text-sm leading-relaxed text-muted-foreground">{r.body}</p>
                   <ul className="mt-auto flex flex-wrap gap-1.5 pt-1">
@@ -152,7 +169,7 @@ export default function EngineeringPage() {
                   <div className="font-mono text-[28px] leading-tight font-semibold">
                     <CountUp to={s.value} suffix={"suffix" in s ? s.suffix : ""} />
                   </div>
-                  <div className="mt-1.5 font-mono text-[11px] tracking-[.06em] text-muted-foreground uppercase">{s.label}</div>
+                  <div className="mt-1.5 font-mono text-xs tracking-[.06em] text-muted-foreground uppercase">{s.label}</div>
                 </div>
               ))}
             </div>
@@ -181,7 +198,7 @@ export default function EngineeringPage() {
                     <>
                       <span className="text-sm leading-tight font-medium">{c.title}</span>
                       <br />
-                      <span className="font-mono text-[11px] tracking-wide text-muted-foreground uppercase">{c.meta}</span>
+                      <span className="font-mono text-xs tracking-wide text-muted-foreground uppercase">{c.meta}</span>
                     </>
                   );
                   return (
@@ -212,9 +229,6 @@ export default function EngineeringPage() {
               <div className="p-10">
                 <EmailCta email={USER.email} />
               </div>
-              <span className="font-mono text-[11px] text-muted-foreground">
-                the button drifts toward the pointer from 60px away · a click throws sparks
-              </span>
             </div>
           </section>
           <SeparatorBand />

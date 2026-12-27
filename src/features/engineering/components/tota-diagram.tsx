@@ -28,7 +28,7 @@ export function TotaDiagram() {
 function TotaStacked({ className }: { className?: string }) {
   return (
     <div className={cn("space-y-2", className)}>
-      <p className="font-mono text-[11px] tracking-[.08em] text-muted-foreground uppercase">adapters · one file each</p>
+      <p className="font-mono text-xs tracking-[.08em] text-muted-foreground uppercase">adapters · one file each</p>
       <div className="grid gap-2">
         {ADAPTERS.map((a) => (
           <div key={a.file} className={card}>
@@ -41,9 +41,9 @@ function TotaStacked({ className }: { className?: string }) {
           <span className="text-[13px] text-muted-foreground">one file, not a rewrite</span>
         </div>
       </div>
-      <p className="pt-2 font-mono text-[11px] tracking-[.08em] text-muted-foreground uppercase">engine · never imports a platform</p>
+      <p className="pt-2 font-mono text-xs tracking-[.08em] text-muted-foreground uppercase">engine · never imports a platform</p>
       <div className={card}>
-        <p className="font-mono text-[11px] tracking-[.08em] text-muted-foreground uppercase">
+        <p className="font-mono text-xs tracking-[.08em] text-muted-foreground uppercase">
           engine.py · plain strings in, plain strings out
         </p>
         <div className="mt-2 flex flex-wrap gap-1.5">
@@ -52,7 +52,7 @@ function TotaStacked({ className }: { className?: string }) {
           ))}
         </div>
       </div>
-      <p className="pt-2 font-mono text-[11px] tracking-[.08em] text-muted-foreground uppercase">services behind the engine</p>
+      <p className="pt-2 font-mono text-xs tracking-[.08em] text-muted-foreground uppercase">services behind the engine</p>
       <div className="flex flex-wrap gap-1.5">
         {SERVICES.map((s) => (
           <Tag key={s}>{s}</Tag>
@@ -83,7 +83,7 @@ function TotaStage({ className }: { className?: string }) {
 
       <Layer depth={8} className="inset-x-[8%] top-[48%] sm:inset-x-[14%]">
         <div className={card}>
-          <p className="font-mono text-[11px] tracking-[.08em] text-muted-foreground uppercase">
+          <p className="font-mono text-xs tracking-[.08em] text-muted-foreground uppercase">
             engine.py · plain strings in, plain strings out
           </p>
           <div className="mt-2 flex flex-wrap gap-1.5">

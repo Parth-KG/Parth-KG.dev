@@ -35,7 +35,9 @@ export const USER: User = {
 
 A brain-tumour MRI classifier of mine reported 95.19%. I spent a summer at DRDO's Solid State Physics Laboratory finding out how much of that was real. Patient-level leakage was worth about 5.8 points on its own. Roughly 85% of the images in the second dataset that gets used for "external validation" turned out to be duplicates of the first. Under scanner-style corruption the same model fell to 38.5% while staying confident.
 
-The habit carries into what I ship. In a phone agent over 3,356 government welfare schemes, the model answers by calling retrieval tools and never from memory, so it cannot invent an eligibility rule for someone who is counting on the money.`,
+The habit carries into what I ship. In a phone agent over 3,356 government welfare schemes, the model answers by calling retrieval tools and never from memory, so it cannot invent an eligibility rule for someone who is counting on the money.
+
+Aiming at a master's in machine learning in Japan, October 2027.`,
   avatar: "/avatar.jpg",
   ogImage: "/og.png",
   /** Set to "/audio/name.mp3" once the recording is in public/audio. Empty uses the browser's speech voice. */
@@ -54,6 +56,10 @@ The habit carries into what I ship. In a phone agent over 3,356 government welfa
   ],
   dateCreated: "2026-10-11",
 };
+
+/** What I am looking for right now. Shown on the home page and at the top of Engineering. Update when it changes. */
+export const AVAILABILITY =
+  "Final-year IT student looking for an AI or data internship in Delhi NCR. Free full time from 31 December 2026.";
 
 export const ORCID = "0009-0004-8674-6002";
 export const EDUCATION_LINE = "B.Tech IT, Minor in AI/ML, at MSIT, GGSIPU · Class of 2027";
