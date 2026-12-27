@@ -39,7 +39,7 @@ export function Overview({ variant = "research" }: { variant?: "research" | "eng
             />
             <IntroItem icon={MapPinIcon} content="Delhi NCR, India" />
             <EmailItem email={USER.email} />
-            <IntroItem icon={Icons.github} content="github.com/Parth-KG · 12 public repos" href="https://github.com/Parth-KG" />
+            <IntroItem icon={Icons.github} content="github.com/Parth-KG" href="https://github.com/Parth-KG" />
             <IntroItem
               icon={Icons.linkedin}
               content="linkedin.com/in/parth-krishan-goswami"

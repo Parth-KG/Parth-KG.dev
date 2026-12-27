@@ -105,4 +105,3 @@ export const NEUROSCAN = {
 } as const;
 
 export const BLOG = { posts: "20+", host: "parthkg.hashnode.dev" } as const;
-export const GITHUB = { repos: 12 } as const;

@@ -4,7 +4,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   {
     icon: "/social/github.svg",
     title: "GitHub",
-    description: "Parth-KG · 12 public repos",
+    description: "Parth-KG",
     href: "https://github.com/Parth-KG",
   },
   {
