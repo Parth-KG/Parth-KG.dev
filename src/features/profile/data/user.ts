@@ -39,7 +39,7 @@ The habit carries into what I ship. In a phone agent over 3,356 government welfa
   avatar: "/avatar.jpg",
   ogImage: "/og.png",
   /** Set to "/audio/name.mp3" once the recording is in public/audio. Empty uses the browser's speech voice. */
-  namePronunciationUrl: "",
+  namePronunciationUrl: "/audio/name.mp3",
   keywords: [
     "Parth Krishan Goswami",
     "machine learning",
