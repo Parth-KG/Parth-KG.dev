@@ -6,8 +6,8 @@ import type { TermLine } from "../components/terminal";
 
 /**
  * Terminal session on the Engineering page. Commands are the ones the
- * repos actually run (neuroscan-ood CI: ruff, mypy, pytest; MeraPaisa:
- * Gradle unit and connected tests); the counts match the repos.
+ * repos actually run (neuroscan-ood CI: ruff, mypy, pytest; Placement
+ * Copilot: pytest and vitest); the counts match the repos.
  */
 export const TERMINAL_TITLE = "parth@mbp · zsh";
 export const TERMINAL_SCRIPT: TermLine[] = [
@@ -19,13 +19,10 @@ export const TERMINAL_SCRIPT: TermLine[] = [
   { kind: "ok", text: "Success: no issues found in 27 source files" },
   { kind: "cmd", text: "cd ../lang-helper-bot && python -c \"from engine import to_english; print(to_english('kaisa hai tu'))\"" },
   { kind: "out", text: "How are you?" },
-  { kind: "cmd", text: "cd ../MeraPaisa && ./gradlew testDebugUnitTest connectedDebugAndroidTest" },
-  { kind: "dim", text: "> Task :app:testDebugUnitTest" },
-  { kind: "dim", text: "> Task :app:connectedDebugAndroidTest" },
-  { kind: "out", text: "Starting 192 tests on RMX3785 - 15" },
-  { kind: "ok", text: "BUILD SUCCESSFUL in 4m 12s" },
-  { kind: "cmd", text: "git describe --tags" },
-  { kind: "out", text: "v3.3.0" },
+  { kind: "cmd", text: "cd ../placement-copilot/backend && pytest -q" },
+  { kind: "ok", text: "70 passed in 6.41s" },
+  { kind: "cmd", text: "cd ../frontend && npx vitest run" },
+  { kind: "ok", text: "Tests  20 passed (20)" },
 ];
 
 export const PRODUCTS: LampItem[] = [
@@ -54,11 +51,11 @@ export const PRODUCTS: LampItem[] = [
     icon: <Icons.markdown className="size-7" />,
   },
   {
-    id: "merapaisa",
-    kicker: "Solo · Kotlin · v1.0.0 to v3.3.0",
-    title: "MeraPaisa",
-    body: "Who owes whom, with no account and no server. Money as whole minor units, every balance a SUM, ten schema versions with tested migrations, 444 JVM and 192 device tests, ten themes.",
-    href: "https://github.com/Parth-KG/MeraPaisa",
+    id: "mnist",
+    kicker: "NumPy only · 784 → 64 → 10",
+    title: "A network by hand",
+    body: "Every gradient derived and coded by hand. 97.26% on MNIST; 2,000 epochs to 30 after inspecting the training loop.",
+    href: "https://github.com/Parth-KG/MultiClass-Digit-Classification",
     icon: <Icons.contrast className="size-7" />,
   },
 ];
@@ -66,22 +63,17 @@ export const PRODUCTS: LampItem[] = [
 /** Add `src: "/screens/<file>.png"` to each once the screenshots exist. */
 /** Strips without `src` show a labelled placeholder until the screenshot arrives. */
 export const SCREENS: Strip[] = [
-  { label: "Sarkari-Sahayak · a call in progress" },
+  {
+    label: "Sarkari-Sahayak · retrieval path",
+    src: "/screens/sarkari-architecture.jpg",
+    alt: "Part of Sarkari-Sahayak's architecture diagram: six scheme tools, bge-m3 vectors, Weaviate hybrid search and the FlashRank reranker over 16,795 section chunks",
+  },
   {
     label: "Tota · Telegram, WhatsApp, Discord",
     src: "/screens/tota-mascot.jpg",
     alt: "Tota's mascot, a parrot with headphones, from the project's README",
   },
-  {
-    label: "MeraPaisa · adjusting a split",
-    src: "/screens/merapaisa-split.jpg",
-    alt: "MeraPaisa's split sheet: four people, locked shares, the total adding up",
-  },
-  {
-    label: "MeraPaisa · balances",
-    src: "/screens/merapaisa-balances.jpg",
-    alt: "MeraPaisa's balances tab: who owes whom across active groups",
-  },
+  { label: "Placement Copilot · a notice being read" },
   { label: "neuroscan-ood · CI green, 24 tests" },
 ];
 
@@ -99,10 +91,10 @@ export const RECEIPTS = [
     tags: ["pytest", "ruff", "mypy", "GitHub Actions"],
   },
   {
-    kicker: "MeraPaisa",
-    title: "No floats in money, no stored balance, no server",
-    body: "Whole minor units; every balance a SUM over entries. Ten schema versions, every migration tested against a seeded database, never a destructive fallback. The updater refuses an APK signed by a different key. Update links keep the ledger after the #, so the host never sees it. v3.3.0 on 10 Oct 2026; 444 JVM and 192 device tests.",
-    tags: ["Kotlin", "Compose", "Room", "R8 · 2.7 MB"],
+    kicker: "Placement Copilot",
+    title: "The approval gate is on the server",
+    body: "A write to the tracker, an MCP server over Postgres, is stored as a pending action and runs once, only after that id is approved, with the stored arguments and not the browser's. Eligibility is plain Python, so the verdict is the same every run. Custom agent loop, step limit 10, streamed over SSE. 70 backend and 20 frontend tests in CI.",
+    tags: ["FastAPI", "MCP", "Postgres", "SSE"],
   },
   {
     kicker: "Price scraper · South Asia Travel Factory",
@@ -114,7 +106,7 @@ export const RECEIPTS = [
 
 export const STATS = [
   { value: 3356, label: "welfare schemes" },
-  { value: 636, label: "tests in MeraPaisa · 444 JVM + 192 device" },
+  { value: 90, label: "tests in Placement Copilot · 70 backend + 20 frontend" },
   { value: 24, label: "unit tests in neuroscan-ood" },
   { value: 20, suffix: "+", label: "posts on Hashnode" },
 ];
@@ -137,9 +129,8 @@ export const CURRENTLY = [
     href: "/research#studies",
   },
   {
-    title:
-      "MeraPaisa v3.3.0 shipped 10 Oct: clearer buttons and a safer lock. Next: photos in backups, then a rework of update links",
-    meta: "GitHub releases",
-    href: "https://github.com/Parth-KG/MeraPaisa/releases/latest",
+    title: "Placement Copilot: live, with an evaluation on 10 real campus notices",
+    meta: "GitHub",
+    href: "https://github.com/Parth-KG/placement-copilot",
   },
 ];

@@ -1,6 +1,6 @@
 /**
- * Locked figures, from the Resume Capsule v1.4 and the MeraPaisa capsule
- * (10 Oct 2026). Charts and copy import from here; never re-type a number.
+ * Locked figures, from the Resume Capsule (v1.24, 26 Dec 2026)
+ * Charts and copy import from here; never re-type a number.
  */
 export const SSPL = {
   slices: 3064,
@@ -82,17 +82,6 @@ export const FLOOD = {
 }`,
 } as const;
 
-export const MERAPAISA = {
-  version: "v3.3.0",
-  releaseDate: "10 Oct 2026",
-  firstRelease: "v1.0.0, May 2026",
-  jvmTests: 444,
-  deviceTests: 192,
-  schemaVersions: 10,
-  themes: 10,
-  apkSizeMb: 2.7,
-  repo: "https://github.com/Parth-KG/MeraPaisa",
-} as const;
 
 /** v2 (fork synced 30 Nov 2026). Not deployed: no live link. */
 export const SARKARI = {

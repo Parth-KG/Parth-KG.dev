@@ -29,7 +29,7 @@ export function Overview({ variant = "research" }: { variant?: "research" | "eng
           <>
             <IntroItem
               icon={Icons.project}
-              content="Ships Python, Kotlin and ML systems · open to applied ML, research engineering and systems roles, Delhi NCR or remote"
+              content="Ships Python and ML systems · open to applied ML, research engineering and systems roles, Delhi NCR or remote"
             />
             <IntroItem
               icon={GraduationCapIcon}

@@ -16,9 +16,6 @@ export const TECH_STACK: TechStack[] = [
   { key: "fastapi", title: "FastAPI", href: "https://fastapi.tiangolo.com", categories: ["Backend"] },
   { key: "flask", title: "Flask", href: "https://flask.palletsprojects.com", categories: ["Backend"] },
   { key: "streamlit", title: "Streamlit", href: "https://streamlit.io", categories: ["Backend"] },
-  { key: "kotlin", title: "Kotlin", href: "https://kotlinlang.org", categories: ["Language"] },
-  { key: "compose", title: "Jetpack Compose", href: "https://developer.android.com/compose", categories: ["Mobile"] },
-  { key: "room", title: "Room", href: "https://developer.android.com/training/data-storage/room", categories: ["Mobile"] },
   { key: "sql", title: "SQL", href: "https://www.sqlite.org", categories: ["Language"] },
   { key: "c", title: "C", href: "https://cs50.harvard.edu/x/", categories: ["Language"] },
   { key: "git", title: "Git", href: "https://git-scm.com", categories: ["Tooling"] },
@@ -29,7 +26,6 @@ export const TECH_STACK: TechStack[] = [
 
 export const ENGINEERING_STACK: TechStack[] = [
   { key: "python", title: "Python", href: "https://www.python.org", categories: ["Language"] },
-  { key: "kotlin", title: "Kotlin", href: "https://kotlinlang.org", categories: ["Language"] },
   { key: "sql", title: "SQL", href: "https://www.sqlite.org", categories: ["Language"] },
   { key: "c", title: "C", href: "https://cs50.harvard.edu/x/", categories: ["Language"] },
   { key: "fastapi", title: "FastAPI", href: "https://fastapi.tiangolo.com", categories: ["Backend"] },
@@ -41,8 +37,6 @@ export const ENGINEERING_STACK: TechStack[] = [
   { key: "groq", title: "Groq", href: "https://groq.com", categories: ["LLM"] },
   { key: "pipecat", title: "Pipecat · LiveKit", href: "https://pipecat.ai", categories: ["Voice"] },
   { key: "twilio", title: "Twilio / SIP", href: "https://www.twilio.com", categories: ["Voice"] },
-  { key: "compose", title: "Jetpack Compose", href: "https://developer.android.com/compose", categories: ["Mobile"] },
-  { key: "room", title: "Room", href: "https://developer.android.com/training/data-storage/room", categories: ["Mobile"] },
   { key: "git", title: "Git", href: "https://git-scm.com", categories: ["Tooling"] },
   { key: "actions", title: "GitHub Actions", href: "https://github.com/features/actions", categories: ["Tooling"] },
   { key: "pytest", title: "pytest · ruff · mypy", href: "https://docs.pytest.org", categories: ["Tooling"] },

@@ -25,8 +25,8 @@ export const DOORS: Door[] = [
   {
     href: "/engineering",
     title: "Engineering",
-    body: "Sarkari-Sahayak, Tota, MeraPaisa and a neural network written by hand. Architecture, screens, test counts, what runs where.",
-    proof: ["Python", "Kotlin", "ML systems"],
+    body: "Sarkari-Sahayak, Placement Copilot, Tota and a neural network written by hand. Architecture, screens, test counts, what runs where.",
+    proof: ["Python", "FastAPI", "ML systems"],
     audience: "For recruiters and hiring managers",
   },
 ];

@@ -63,12 +63,12 @@ export const ENGINEERING_INTRO = {
   flipSentences: [
     "I ship the systems around the numbers.",
     "Sarkari-Sahayak: 3,356 welfare schemes by phone in nine languages, Top 4 at Agent{a}thon 2026.",
-    "MeraPaisa v3.3.0: a ledger with no server, 444 JVM and 192 device tests.",
+    "Placement Copilot: 98% field accuracy on 10 real notices, 90 tests in CI.",
     "Tota: one engine, three chat platforms, text or voice.",
   ],
-  hatchNote: "one engine · three adapters · zero floats in money",
+  hatchNote: "one engine · three adapters · six retrieval tools",
   roleLine:
-    "Ships Python, Kotlin and ML systems · open to applied ML, research engineering and systems roles, Delhi NCR or remote",
+    "Ships Python and ML systems · open to applied ML, research engineering and systems roles, Delhi NCR or remote",
 };
 
 export const RESEARCH_INTRO = {

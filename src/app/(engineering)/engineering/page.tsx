@@ -37,7 +37,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: { absolute: "Parth Krishan Goswami · Engineering" },
   description:
-    "What Parth Krishan Goswami ships: Sarkari-Sahayak, Tota, MeraPaisa and a neural network written by hand. Python, Kotlin and ML systems.",
+    "What Parth Krishan Goswami ships: Sarkari-Sahayak, Placement Copilot, Tota and a neural network written by hand. Python and ML systems.",
   alternates: { canonical: "/engineering" },
   openGraph: {
     url: "/engineering",
