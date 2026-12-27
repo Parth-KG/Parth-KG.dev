@@ -13,81 +13,71 @@ export type Strip = {
 };
 
 /**
- * A row of slices; one is open and lit from above, the rest are narrow
- * and grey. Hover (mouse), focus or tap opens a strip. `flex-grow` is
- * animated rather than a layout transform, so photos re-crop honestly.
+ * One large frame that shows the whole picture, uncropped, with a row of
+ * thumbnails under it. Click or focus a thumbnail to switch; click the
+ * frame to open the image at full size in a new tab.
  */
 export function StripReel({ items, className }: { items: Strip[]; className?: string }) {
   const [open, setOpen] = useState(0);
+  const current = items[open];
 
   return (
-    <div className={cn("flex h-[360px] gap-2 max-sm:h-[520px] max-sm:flex-col", className)}>
-      {items.map((s, i) => {
-        const isOpen = open === i;
-        return (
-          <button
-            key={s.label}
-            type="button"
-            onPointerEnter={(e) => e.pointerType === "mouse" && setOpen(i)}
-            onFocus={() => setOpen(i)}
-            onClick={() => setOpen(i)}
-            aria-pressed={isOpen}
-            className={cn(
-              "relative isolate flex min-w-0 items-end overflow-hidden rounded-xl border border-border bg-muted p-3.5 text-left",
-              "transition-[flex-grow] duration-700 ease-[cubic-bezier(.16,1,.3,1)] motion-reduce:transition-none",
-              isOpen ? "grow-[6]" : "grow"
-            )}
-          >
-            {s.src ? (
-              <Image
-                src={s.src}
-                alt={s.alt ?? s.label}
-                fill
-                sizes="(min-width: 768px) 768px, 100vw"
-                className={cn(
-                  "-z-10 object-cover transition-[filter,transform] duration-700 motion-reduce:transition-none",
-                  isOpen ? "scale-100" : "scale-[1.08] brightness-[.6] grayscale"
-                )}
-              />
-            ) : (
-              <>
-                <span
-                  aria-hidden
-                  className={cn(
-                    "absolute inset-0 -z-10 transition-opacity duration-700",
-                    "bg-[repeating-linear-gradient(315deg,var(--pattern-foreground)_0,var(--pattern-foreground)_1px,transparent_0,transparent_50%)] bg-size-[10px_10px] [--pattern-foreground:var(--color-border)]/70",
-                    isOpen ? "opacity-100" : "opacity-50"
-                  )}
-                />
-                <span
-                  className={cn(
-                    "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-lg border border-dashed border-border bg-background px-2.5 py-1.5 font-mono text-[11px] tracking-[.08em] whitespace-nowrap text-muted-foreground uppercase transition-opacity delay-300 duration-400",
-                    isOpen ? "opacity-100" : "opacity-0"
-                  )}
-                >
-                  screenshot pending
-                </span>
-              </>
-            )}
-            <span
-              aria-hidden
-              className={cn(
-                "absolute inset-x-0 top-0 h-0.5 origin-left bg-info transition-transform delay-150 duration-700 ease-[cubic-bezier(.16,1,.3,1)]",
-                isOpen ? "scale-x-100" : "scale-x-0"
-              )}
+    <div className={cn("space-y-3", className)}>
+      <figure className="m-0">
+        <a
+          href={current.src ?? "#"}
+          target={current.src ? "_blank" : undefined}
+          rel="noopener noreferrer"
+          aria-label={current.src ? `Open full size: ${current.label}` : undefined}
+          className="relative block aspect-[4/3] overflow-hidden rounded-xl border border-border bg-zinc-950"
+        >
+          {current.src ? (
+            <Image
+              key={current.src}
+              src={current.src}
+              alt={current.alt ?? current.label}
+              fill
+              sizes="(min-width: 768px) 736px, 100vw"
+              className="object-contain"
+              priority={open === 0}
             />
-            <span
-              className={cn(
-                "relative font-mono text-[11px] tracking-[.08em] text-foreground uppercase transition-all",
-                s.src && "rounded-md bg-background/85 px-2 py-1 backdrop-blur-sm",
-                isOpen ? "" : "rotate-180 [writing-mode:vertical-rl] max-sm:rotate-0 max-sm:[writing-mode:horizontal-tb]"
-              )}
-            >
-              {s.label}
+          ) : (
+            <span className="absolute inset-0 flex items-center justify-center font-mono text-xs tracking-[.08em] text-muted-foreground uppercase">
+              screenshot pending
             </span>
-          </button>
-        );
-      })}
+          )}
+        </a>
+        <figcaption className="mt-2 font-mono text-xs text-muted-foreground">{current.label}</figcaption>
+      </figure>
+
+      <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+        {items.map((s, i) => {
+          const isOpen = open === i;
+          return (
+            <li key={s.label}>
+              <button
+                type="button"
+                onClick={() => setOpen(i)}
+                onFocus={() => setOpen(i)}
+                aria-pressed={isOpen}
+                aria-label={`Show: ${s.label}`}
+                className={cn(
+                  "relative block aspect-[4/3] w-full overflow-hidden rounded-lg border bg-zinc-950 transition-[border-color,opacity]",
+                  isOpen ? "border-info opacity-100" : "border-border opacity-60 hover:opacity-100"
+                )}
+              >
+                {s.src ? (
+                  <Image src={s.src} alt="" fill sizes="184px" className="object-cover" />
+                ) : (
+                  <span className="absolute inset-0 flex items-center justify-center font-mono text-[10px] text-muted-foreground uppercase">
+                    pending
+                  </span>
+                )}
+              </button>
+            </li>
+          );
+        })}
+      </ul>
     </div>
   );
 }

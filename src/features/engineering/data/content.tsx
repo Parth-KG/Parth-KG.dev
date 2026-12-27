@@ -63,9 +63,9 @@ export const PRODUCTS: LampItem[] = [
 /** Add `src: "/screens/<file>.png"` to each once the screenshots exist. */
 export const SCREENS: Strip[] = [
   {
-    label: "Sarkari-Sahayak · retrieval path",
+    label: "Sarkari-Sahayak · one phone call, end to end",
     src: "/screens/sarkari-architecture.jpg",
-    alt: "Part of Sarkari-Sahayak's architecture diagram: six scheme tools, bge-m3 vectors, Weaviate hybrid search and the FlashRank reranker over 16,795 section chunks",
+    alt: "Sarkari-Sahayak's call path: phone caller, Twilio and LiveKit, Pipecat, Sarvam speech-to-text, a language router, the LLM on Groq calling six retrieval tools over Weaviate hybrid search and a FlashRank reranker, then Sarvam text-to-speech back to the caller",
   },
   {
     label: "Tota · Telegram, WhatsApp, Discord",
