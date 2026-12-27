@@ -29,13 +29,20 @@ export async function fetchLatestHashnodePosts(
   limit = 5
 ): Promise<{ posts: HashnodePostSummary[]; live: boolean }> {
   try {
-    const res = await fetch("https://gql.hashnode.com", {
+    const res = await fetch("https://gql.hashnode.com/", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+        "User-Agent": `parthkg-site (+https://${PUBLICATION_HOST})`,
+      },
       body: JSON.stringify({ query: QUERY, variables: { host: PUBLICATION_HOST, first: limit } }),
       next: { revalidate: 60 * 60 * 6, tags: ["hashnode:latest"] },
     });
-    if (!res.ok) throw new Error(`Hashnode ${res.status}`);
+    const type = res.headers.get("content-type") ?? "";
+    if (!res.ok || !type.includes("json")) {
+      throw new Error(`Hashnode ${res.status}, content-type ${type || "none"}`);
+    }
     const json = await res.json();
     const edges: Array<{ node: HashnodePostSummary & { slug: string } }> =
       json?.data?.publication?.posts?.edges ?? [];
