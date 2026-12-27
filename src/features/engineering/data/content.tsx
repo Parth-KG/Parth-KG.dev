@@ -2,6 +2,7 @@ import { Icons } from "@/components/icons";
 
 import type { LampItem } from "../components/lamp-grid";
 import type { Strip } from "../components/strip-reel";
+import { SARKARI_SEARCH_CODE } from "./sarkari-code";
 import type { TermLine } from "../components/terminal";
 
 /**
@@ -64,9 +65,15 @@ export const PRODUCTS: LampItem[] = [
 export const SCREENS: Strip[] = [
   {
     label: "Sarkari-Sahayak · one phone call, end to end",
-    src: "/screens/sarkari-architecture.jpg",
+    src: "/screens/sarkari-architecture-light.jpg",
+    srcDark: "/screens/sarkari-architecture-dark.jpg",
     alt: "Sarkari-Sahayak's call path: phone caller, Twilio and LiveKit, Pipecat, Sarvam speech-to-text, a language router, the LLM on Groq calling six retrieval tools over Weaviate hybrid search and a FlashRank reranker, then Sarvam text-to-speech back to the caller",
   },
+  {
+    label: "Sarkari-Sahayak · search_schemes, the hybrid query",
+    code: { file: "voice/retrieval/retriever.py", text: SARKARI_SEARCH_CODE },
+  },
+
   {
     label: "Tota · Telegram, WhatsApp, Discord",
     src: "/screens/tota-mascot.jpg",
