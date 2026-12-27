@@ -61,7 +61,6 @@ export const PRODUCTS: LampItem[] = [
 ];
 
 /** Add `src: "/screens/<file>.png"` to each once the screenshots exist. */
-/** Strips without `src` show a labelled placeholder until the screenshot arrives. */
 export const SCREENS: Strip[] = [
   {
     label: "Sarkari-Sahayak · retrieval path",
@@ -73,8 +72,16 @@ export const SCREENS: Strip[] = [
     src: "/screens/tota-mascot.jpg",
     alt: "Tota's mascot, a parrot with headphones, from the project's README",
   },
-  { label: "Placement Copilot · a notice being read" },
-  { label: "neuroscan-ood · CI green, 24 tests" },
+  {
+    label: "Placement Copilot · a notice, read and scored",
+    src: "/screens/placement-copilot.jpg",
+    alt: "Placement Copilot after reading a sample notice: the agent log finished in 7 steps, an Eligible stamp and a fit score of +55",
+  },
+  {
+    label: "neuroscan-ood · checks passing, v1.0.0",
+    src: "/screens/neuroscan-ood-repo.jpg",
+    alt: "The neuroscan-ood repository on GitHub: a green check on the latest commit, 34 commits, release v1.0.0",
+  },
 ];
 
 export const RECEIPTS = [
