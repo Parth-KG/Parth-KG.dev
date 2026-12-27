@@ -78,7 +78,7 @@ export const SCREENS: Strip[] = [
     label: "Tota on Telegram · Hinglish in, English out",
     src: "/screens/tota-chat-light.jpg",
     srcDark: "/screens/tota-chat-dark.jpg",
-    alt: "A Telegram chat with Tota: the bot corrects or translates each message, by text or voice note, and replies in English",
+    alt: "A Telegram chat with Tota, its parrot mascot in the top corner: the bot corrects or translates each message, by text or voice note, and replies in English",
   },
   {
     label: "Placement Copilot · a verdict, with red flags",
