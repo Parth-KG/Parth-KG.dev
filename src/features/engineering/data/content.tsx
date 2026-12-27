@@ -33,7 +33,7 @@ export const PRODUCTS: LampItem[] = [
     id: "sarkari",
     kicker: "Team of four · Top 4, Agent{a}thon 2026",
     title: "Sarkari-Sahayak",
-    body: "Voice and chat over 3,397 welfare schemes, from a keypad phone with no internet. The model answers only through a search tool, never from memory.",
+    body: "A phone agent over 3,356 welfare schemes, in nine languages, from any keypad phone with no internet. The model answers only through six retrieval tools, never from memory.",
     href: "https://github.com/Parth-KG/Sarkari-Sahayak",
     icon: <Icons.project className="size-7" />,
   },
@@ -66,8 +66,7 @@ export const PRODUCTS: LampItem[] = [
 /** Add `src: "/screens/<file>.png"` to each once the screenshots exist. */
 /** Strips without `src` show a labelled placeholder until the screenshot arrives. */
 export const SCREENS: Strip[] = [
-  { label: "Sarkari-Sahayak · web chat" },
-  { label: "Sarkari-Sahayak · keypad phone flow" },
+  { label: "Sarkari-Sahayak · a call in progress" },
   {
     label: "Tota · Telegram, WhatsApp, Discord",
     src: "/screens/tota-mascot.jpg",
@@ -89,9 +88,9 @@ export const SCREENS: Strip[] = [
 export const RECEIPTS = [
   {
     kicker: "Sarkari-Sahayak",
-    title: "Hybrid retrieval, grounded answers",
-    body: "Qdrant: BGE-M3 dense + BM25, fused by RRF, one point per scheme over 39-field records with zero nulls. Voice: Twilio over SIP into LiveKit, Pipecat with VAD and turn detection, Sarvam STT and TTS, gpt-oss-20b. Chat: stateless FastAPI on gpt-oss-120b. Idempotent, resumable ingestion.",
-    tags: ["Qdrant", "BGE-M3", "RRF", "FastAPI"],
+    title: "Hybrid retrieval, grounded answers, nine languages",
+    body: "Weaviate, self-hosted in Docker: multilingual bge-m3 vectors on the caller's own words plus BM25 on an English copy, hybrid alpha 0.6, FlashRank reranking, top 3 schemes from 15 candidates. Call path: Twilio over SIP into LiveKit, Pipecat with Silero VAD, Sarvam STT and TTS, gpt-oss-20b. Ingestion in batches of 200 with retry and checkpoint resume.",
+    tags: ["Weaviate", "bge-m3", "FlashRank", "Pipecat"],
   },
   {
     kicker: "neuroscan-ood",
@@ -114,10 +113,10 @@ export const RECEIPTS = [
 ];
 
 export const STATS = [
-  { value: 3397, label: "welfare schemes" },
+  { value: 3356, label: "welfare schemes" },
   { value: 636, label: "tests in MeraPaisa · 444 JVM + 192 device" },
   { value: 24, label: "unit tests in neuroscan-ood" },
-  { value: 18, label: "posts on Hashnode" },
+  { value: 20, suffix: "+", label: "posts on Hashnode" },
 ];
 
 export const CURRENTLY = [

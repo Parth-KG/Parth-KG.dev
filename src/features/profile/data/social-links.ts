@@ -16,7 +16,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   {
     icon: "/social/hashnode.svg",
     title: "Hashnode",
-    description: "My Journey with Machine Learning · 18 posts",
+    description: "My Journey with Machine Learning · 20+ posts",
     href: "https://parthkg.hashnode.dev",
   },
   {

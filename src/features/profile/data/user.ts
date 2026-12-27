@@ -35,7 +35,7 @@ export const USER: User = {
 
 A brain-tumour MRI classifier of mine reported 95.19%. I spent a summer at DRDO's Solid State Physics Laboratory finding out how much of that was real. Patient-level leakage was worth about 5.8 points on its own. Roughly 85% of the images in the second dataset that gets used for "external validation" turned out to be duplicates of the first. Under scanner-style corruption the same model fell to 38.5% while staying confident.
 
-The habit carries into what I ship. In an LLM assistant over 3,397 government welfare schemes, the model answers by calling a search tool and never from memory, so it cannot invent an eligibility rule for someone who is counting on the money.`,
+The habit carries into what I ship. In a phone agent over 3,356 government welfare schemes, the model answers by calling retrieval tools and never from memory, so it cannot invent an eligibility rule for someone who is counting on the money.`,
   avatar: "/avatar.jpg",
   ogImage: "/og.png",
   /** Set to "/audio/name.mp3" once the recording is in public/audio. Empty uses the browser's speech voice. */
@@ -62,7 +62,7 @@ export const EDUCATION_LINE = "B.Tech IT, Minor in AI/ML, at MSIT, GGSIPU · Cla
 export const ENGINEERING_INTRO = {
   flipSentences: [
     "I ship the systems around the numbers.",
-    "Sarkari-Sahayak: 3,397 welfare schemes by voice or chat, Top 4 at Agent{a}thon 2026.",
+    "Sarkari-Sahayak: 3,356 welfare schemes by phone in nine languages, Top 4 at Agent{a}thon 2026.",
     "MeraPaisa v3.3.0: a ledger with no server, 444 JVM and 192 device tests.",
     "Tota: one engine, three chat platforms, text or voice.",
   ],

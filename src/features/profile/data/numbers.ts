@@ -73,15 +73,12 @@ export const FLOOD = {
   preprintDoi: "10.5281/zenodo.20084689",
   repo: "https://github.com/Parth-KG/Flood-Prediction",
   citation:
-    'P. K. Goswami, J. Arora and Indu, "A Head-to-Head Study of Ensemble and Deep Learning Algorithms for Flood Damage Prediction in Japan." Presented at the 9th International Conference on Pattern Analysis, Understanding and Learning (PAUL 2026), Poornima University, Jaipur, 3 to 5 December 2026. Earlier preprint: doi:10.5281/zenodo.20084689.',
-  bibtex: `@inproceedings{goswami2026flood,
-  author    = {Goswami, Parth Krishan and Arora, Jyoti and Indu},
-  title     = {A Head-to-Head Study of Ensemble and Deep Learning Algorithms for Flood Damage Prediction in Japan},
-  booktitle = {9th International Conference on Pattern Analysis, Understanding and Learning (PAUL 2026)},
-  address   = {Jaipur, India},
-  month     = dec,
-  year      = {2026},
-  note      = {Earlier preprint: doi:10.5281/zenodo.20084689}
+    'P. K. Goswami, J. Arora and Indu, "A Head-to-Head Study of Ensemble and Deep Learning Algorithms for Flood Damage Prediction in Japan." Presented at PAUL 2026. Earlier preprint: doi:10.5281/zenodo.20084689.',
+  bibtex: `@misc{goswami2026flood,
+  author = {Goswami, Parth Krishan and Arora, Jyoti and Indu},
+  title  = {A Head-to-Head Study of Ensemble and Deep Learning Algorithms for Flood Damage Prediction in Japan},
+  note   = {Presented at the 9th International Conference on Pattern Analysis, Understanding and Learning (PAUL 2026), December 2026. Earlier preprint: doi:10.5281/zenodo.20084689},
+  year   = {2026}
 }`,
 } as const;
 
@@ -97,11 +94,13 @@ export const MERAPAISA = {
   repo: "https://github.com/Parth-KG/MeraPaisa",
 } as const;
 
+/** v2 (fork synced 30 Nov 2026). Not deployed: no live link. */
 export const SARKARI = {
-  schemes: 3397,
-  fields: 39,
+  schemes: 3356,
+  chunks: 16795,
+  languages: 9,
+  tools: 6,
   repo: "https://github.com/Parth-KG/Sarkari-Sahayak",
-  live: "https://sarkari-sahayak-seven.vercel.app",
 } as const;
 
 export const MNIST = { acc: 97.26, epochsFrom: 2000, epochsTo: 30 } as const;
@@ -116,5 +115,5 @@ export const NEUROSCAN = {
   msPerImage: 14.96,
 } as const;
 
-export const BLOG = { posts: 18, host: "parthkg.hashnode.dev" } as const;
+export const BLOG = { posts: "20+", host: "parthkg.hashnode.dev" } as const;
 export const GITHUB = { repos: 12 } as const;

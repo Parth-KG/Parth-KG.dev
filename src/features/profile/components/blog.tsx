@@ -44,7 +44,7 @@ export async function Blog() {
             rel="noopener noreferrer"
             className="text-xs text-muted-foreground underline hover:text-foreground"
           >
-            View all 18 on Hashnode →
+            View all 20+ on Hashnode →
           </a>
         </div>
       </div>

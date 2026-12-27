@@ -6,9 +6,9 @@ export const PROJECTS: Project[] = [
     title: "Sarkari-Sahayak",
     period: { start: "06.2026", end: "06.2026" },
     link: "https://github.com/Parth-KG/Sarkari-Sahayak",
-    skills: ["Qdrant", "BGE-M3", "BM25 + RRF", "tool calling", "FastAPI", "Twilio / SIP"],
+    skills: ["Pipecat", "Weaviate", "bge-m3 + BM25", "FlashRank", "tool calling", "Twilio / SIP"],
     description:
-      "A voice and chat assistant over 3,397 Indian government welfare schemes, reachable from a basic keypad phone with no internet. Built end to end in a team of four; Top 4 at Agent{a}thon 2026. The LLM can answer only through a search tool, never from memory, so it can't invent a scheme or an eligibility rule.\n\nHybrid retrieval in Qdrant: BGE-M3 dense vectors plus BM25, fused by Reciprocal Rank Fusion, over 3,397 schemes cleaned into strict 39-field records with zero nulls, one point per scheme so results come back whole and citable. Voice path: Twilio over SIP into LiveKit, a Pipecat pipeline with VAD and turn detection, Sarvam STT and TTS, gpt-oss-20b. Chat path: a stateless FastAPI service on gpt-oss-120b. Ingestion is idempotent and resumable.",
+      "A phone agent over 3,356 Indian government welfare schemes that works from any keypad phone with no internet. Built in a team of four; Top 4 at Agent{a}thon 2026. The model answers only through six retrieval tools, never from memory, so it can't invent a scheme or an eligibility rule.\n\nCall path: Twilio over SIP into LiveKit, a Pipecat pipeline with Silero VAD, Sarvam speech in both directions, gpt-oss-20b on Groq. A language router follows the caller across nine languages with no keypad menu, which cuts 6 to 12 seconds from the start of every call. Retrieval: 16,795 section chunks in self-hosted Weaviate, hybrid search where the caller's own words drive multilingual bge-m3 vectors and an English copy drives BM25, then FlashRank reranking. Follow-up lookups fetch by filter instead of searching again, since 16,770 of 16,780 scheme sections are a single chunk. Tested offline; not deployed at the moment.",
     isExpanded: true,
   },
   {

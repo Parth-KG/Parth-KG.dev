@@ -112,7 +112,7 @@ export default function EngineeringPage() {
           <Panel id="screens">
             <PanelHeader className="flex flex-wrap items-end justify-between gap-2">
               <PanelTitle>Screens</PanelTitle>
-              <span className="pb-2 font-mono text-xs text-muted-foreground">three to come</span>
+              <span className="pb-2 font-mono text-xs text-muted-foreground">two to come</span>
             </PanelHeader>
             <PanelContent>
               <StripReel items={SCREENS} />
@@ -150,7 +150,7 @@ export default function EngineeringPage() {
               {STATS.map((s) => (
                 <div key={s.label}>
                   <div className="font-mono text-[28px] leading-tight font-semibold">
-                    <CountUp to={s.value} />
+                    <CountUp to={s.value} suffix={"suffix" in s ? s.suffix : ""} />
                   </div>
                   <div className="mt-1.5 font-mono text-[11px] tracking-[.06em] text-muted-foreground uppercase">{s.label}</div>
                 </div>

@@ -18,7 +18,7 @@ export const DOORS: Door[] = [
   {
     href: "/research",
     title: "Research",
-    body: "The DRDO brain-MRI audit, a flood-damage paper presented at PAUL 2026, and a RAG cost study in progress. Charts, tables, citations.",
+    body: "The DRDO brain-MRI audit, a flood-damage paper presented at PAUL 2026, and a study of vector compression across six languages. Charts, tables, citations.",
     proof: ["neuroscan-ood", "PAUL 2026", "ORCID"],
     audience: "For supervisors and reviewers",
   },
