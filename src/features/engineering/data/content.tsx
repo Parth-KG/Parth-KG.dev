@@ -81,9 +81,9 @@ export const SCREENS: Strip[] = [
     alt: "A Telegram chat with Tota, its parrot mascot in the top corner: the bot corrects or translates each message, by text or voice note, and replies in English",
   },
   {
-    label: "Placement Copilot · a verdict, with red flags",
+    label: "Placement Copilot · eligible, scored, and the risks it caught",
     src: "/screens/placement-copilot.jpg",
-    alt: "Placement Copilot's verdict card for a sample notice: an Eligible stamp, a fit score of +45, and two red flags found while researching the company",
+    alt: "Placement Copilot's verdict card for a made-up test notice: an Eligible stamp, a fit score of +45, and the two warnings it raised after researching the company",
   },
   {
     label: "neuroscan-ood · CI runs on every push",
