@@ -75,19 +75,21 @@ export const SCREENS: Strip[] = [
   },
 
   {
-    label: "Tota · Telegram, WhatsApp, Discord",
-    src: "/screens/tota-mascot.jpg",
-    alt: "Tota's mascot, a parrot with headphones, from the project's README",
+    label: "Tota on Telegram · Hinglish in, English out",
+    src: "/screens/tota-chat-light.jpg",
+    srcDark: "/screens/tota-chat-dark.jpg",
+    alt: "A Telegram chat with Tota: the bot corrects or translates each message, by text or voice note, and replies in English",
   },
   {
-    label: "Placement Copilot · a notice, read and scored",
+    label: "Placement Copilot · a verdict, with red flags",
     src: "/screens/placement-copilot.jpg",
-    alt: "Placement Copilot after reading a sample notice: the agent log finished in 7 steps, an Eligible stamp and a fit score of +55",
+    alt: "Placement Copilot's verdict card for a sample notice: an Eligible stamp, a fit score of +45, and two red flags found while researching the company",
   },
   {
-    label: "neuroscan-ood · checks passing, v1.0.0",
-    src: "/screens/neuroscan-ood-repo.jpg",
-    alt: "The neuroscan-ood repository on GitHub: a green check on the latest commit, 34 commits, release v1.0.0",
+    label: "neuroscan-ood · CI runs on every push",
+    src: "/screens/neuroscan-ood-actions-light.jpg",
+    srcDark: "/screens/neuroscan-ood-actions-dark.jpg",
+    alt: "The GitHub Actions page for neuroscan-ood: 34 workflow runs, the latest six passing",
   },
 ];
 
