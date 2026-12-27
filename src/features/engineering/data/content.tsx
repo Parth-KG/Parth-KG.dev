@@ -128,7 +128,7 @@ export const STATS = [
 
 export const CURRENTLY = [
   {
-    title: "Writing a RAG pipeline in public",
+    title: "Writing a SQL series in public",
     meta: "My Journey with Machine Learning · Hashnode",
     href: "https://parthkg.hashnode.dev",
   },
