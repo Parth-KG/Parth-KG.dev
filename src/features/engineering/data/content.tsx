@@ -38,6 +38,14 @@ export const PRODUCTS: LampItem[] = [
     icon: <Icons.project className="size-7" />,
   },
   {
+    id: "placement-copilot",
+    kicker: "Solo · live · FastAPI, Next.js, MCP",
+    title: "Placement Copilot",
+    body: "Paste a campus placement notice; an agent extracts the facts, checks eligibility in plain Python, researches the company, scores the fit and asks before it saves anything. 98% field accuracy on 10 real notices.",
+    href: "https://placement-copilot-iota.vercel.app",
+    icon: <Icons.json className="size-7" />,
+  },
+  {
     id: "tota",
     kicker: "Solo · live on three platforms",
     title: "Tota",
@@ -52,14 +60,6 @@ export const PRODUCTS: LampItem[] = [
     body: "Who owes whom, with no account and no server. Money as whole minor units, every balance a SUM, ten schema versions with tested migrations, 444 JVM and 192 device tests, ten themes.",
     href: "https://github.com/Parth-KG/MeraPaisa",
     icon: <Icons.contrast className="size-7" />,
-  },
-  {
-    id: "mnist",
-    kicker: "NumPy only · 784 → 64 → 10",
-    title: "A network by hand",
-    body: "Every gradient derived and coded by hand. 97.26% on MNIST; 2,000 epochs to 30 after inspecting the training loop.",
-    href: "https://github.com/Parth-KG/MultiClass-Digit-Classification",
-    icon: <Icons.json className="size-7" />,
   },
 ];
 

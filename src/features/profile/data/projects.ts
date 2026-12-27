@@ -12,6 +12,15 @@ export const PROJECTS: Project[] = [
     isExpanded: true,
   },
   {
+    id: "placement-copilot",
+    title: "Placement Copilot",
+    period: { start: "12.2026", end: "12.2026" },
+    link: "https://github.com/Parth-KG/placement-copilot",
+    skills: ["FastAPI", "tool-calling agent", "MCP", "Postgres", "SSE", "Next.js", "Langfuse"],
+    description:
+      "An agent that turns a messy campus placement notice into a decision (solo; live at [placement-copilot-iota.vercel.app](https://placement-copilot-iota.vercel.app)). It extracts the facts into a strict schema, checks eligibility and skills in plain Python so the answer is the same every time, reads the student's own notes before the web, scores the fit from -100 to +100 with red flags, checks the tracker for test-date clashes, and asks before it saves anything.\n\nA custom agent loop of about 150 lines with a step limit of 10, streamed to the browser over SSE. The approval gate sits on the server: a write to the tracker, an MCP server over Postgres, runs once, only after approval of a stored request, so a prompt-injected notice can't change anything. gpt-oss-20b extracts, gpt-oss-120b plans and scores.\n\nEvaluated on 10 real notices from my college, three runs each: field accuracy rose from 88% to 98% (502 of 510) after fixes, with the same eligibility verdict in 29 of 30 runs. The fixes were tuned on those same 10 notices, so 98% is optimistic. 70 backend and 20 frontend tests, CI on every push.",
+  },
+  {
     id: "tota",
     title: "Tota",
     period: { start: "06.2026", end: "09.2026" },
