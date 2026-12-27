@@ -133,19 +133,13 @@ export const CURRENTLY = [
     href: "https://parthkg.hashnode.dev",
   },
   {
-    title: "Extending neuroscan-ood toward external validation across acquisition sources",
-    meta: "GitHub",
-    href: "https://github.com/Parth-KG/neuroscan-ood",
-  },
-  {
-    title:
-      "Langgap: does vector compression treat all languages equally? 33 FAISS settings on 950,627 parallel passages in six languages, with Jagrit Goel.",
+    title: "Langgap: does vector compression treat all languages equally? With Jagrit Goel.",
     meta: "Manuscript in preparation",
     href: "https://github.com/Parth-KG/langgap",
   },
   {
-    title: "Placement Copilot: live, with an evaluation on 10 real campus notices",
+    title: "Deploying Sarkari-Sahayak's nine-language phone agent, with the team",
     meta: "GitHub",
-    href: "https://github.com/Parth-KG/placement-copilot",
+    href: "https://github.com/Parth-KG/Sarkari-Sahayak",
   },
 ];
